@@ -1,27 +1,11 @@
 {
-  "language_models": {
-    "openai_compatible": {
-      "Lemonade": {
-        "api_url": "http://localhost:13305/api/v1",
-        "available_models": [
-          {
-            "name": "Qwen3-Coder-30B-A3B-Instruct-GGUF-Q3_K_M",
-            "max_tokens": 200000,
-            "max_output_tokens": 32000,
-            "max_completion_tokens": 200000,
-            "capabilities": {
-              "tools": true,
-              "images": false,
-              "parallel_tool_calls": false,
-              "prompt_cache_key": false,
-              "chat_completions": true,
-              "interleaved_reasoning": false,
-              "max_tokens_parameter": false
-            }
-          }
-        ]
-      }
-    }
+  "agent": {
+    "dock": "right",
+    "threads_sidebar": {
+      "position": "left"
+    },
+    "favorite_models": [],
+    "model_parameters": []
   },
   "completion_menu_item_kind": "symbol",
   "cli_default_open_behavior": "existing_window",
@@ -29,7 +13,7 @@
   "edit_predictions": {
     "provider": "copilot"
   },
-  "diff_view_style": "unified",
+  "diff_view_style": "split",
   "which_key": {
     "delay_ms": 500,
     "enabled": true
@@ -45,14 +29,6 @@
     "font_family": "FantasqueSansM Nerd Font",
     "font_size": 12.0
   },
-  "agent_servers": {
-    "github-copilot-cli": {
-      "default_config_options": {
-        "mode": "https://agentclientprotocol.com/protocol/session-modes#agent"
-      },
-      "type": "registry"
-    }
-  },
   "project_panel": {
     "dock": "left"
   },
@@ -61,17 +37,6 @@
   },
   "collaboration_panel": {
     "dock": "left"
-  },
-  "agent": {
-    "default_profile": "ask",
-    "default_model": {
-      "provider": "Lemonade",
-      "model": "Qwen3-Coder-30B-A3B-Instruct-GGUF-Q3_K_M",
-      "enable_thinking": false
-    },
-    "dock": "right",
-    "favorite_models": [],
-    "model_parameters": []
   },
   "git_panel": {
     "tree_view": true,

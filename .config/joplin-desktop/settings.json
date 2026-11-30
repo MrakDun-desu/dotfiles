@@ -1,0 +1,54 @@
+{
+	"$schema": "https://joplinapp.org/schema/settings.json",
+	"altInstanceId": "",
+	"sync.target": 5,
+	"sync.5.path": "https://vivicloud.cc/remote.php/dav/files/Murakella/Joplin",
+	"sync.5.username": "Murakella",
+	"locale": "en_US",
+	"theme": 5,
+	"preferredDarkTheme": 5,
+	"markdown.plugin.softbreaks": true,
+	"markdown.plugin.typographer": false,
+	"markdown.plugin.sub": true,
+	"markdown.plugin.sup": true,
+	"markdown.plugin.abbr": true,
+	"style.editor.fontSize": 13,
+	"style.editor.fontFamily": "FantasqueSansM Nerd Font",
+	"style.editor.monospaceFontFamily": "FantasqueSansM Nerd Font Mono",
+	"style.viewer.fontFamily": "Cantarell",
+	"ui.layout": {
+		"key": "root",
+		"children": [
+			{
+				"key": "sideBar",
+				"width": 250,
+				"visible": true
+			},
+			{
+				"key": "noteList",
+				"width": 250,
+				"visible": true
+			},
+			{
+				"key": "editor",
+				"flexible": true,
+				"visible": true
+			},
+			{
+				"key": "chatPanel",
+				"width": 340,
+				"visible": false
+			}
+		],
+		"visible": true
+	},
+	"noteVisiblePanes": [
+		"editor",
+		"viewer"
+	],
+	"editor.keyboardMode": "vim",
+	"api.token": "b0a2eba6fe5639555a95f54a3b0b1a7889298a15a51c5da6f3db4f6fc411127a5285b0554a7297eeefdab5c6d04e072e5334b5da0c91f5fa3d7a468154ba003a",
+	"spellChecker.languages": [
+		"en-US"
+	]
+}

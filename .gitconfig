@@ -4,6 +4,7 @@
 [user]
     name = Marek Danco
     email = m.danco42@gmail.com
+	signingkey = /home/mrakwork/.ssh/id_ed25519.pub
 
 [core]
     editor = nvim
@@ -30,3 +31,7 @@
 	helper = !/usr/bin/gh auth git-credential
 [pull]
 	rebase = false
+[gpg]
+	format = ssh
+[push]
+	autoSetupRemote = true

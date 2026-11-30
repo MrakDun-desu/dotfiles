@@ -9,10 +9,6 @@ end
 alias ls='eza -la --color=always --group-directories-first --icons=always'
 alias lt='eza -lT --color=always --group-directories-first --icons=always'
 
-function cd
-    builtin cd $argv && ls
-end
-
 set -gx EDITOR nvim
 
 function y
@@ -26,4 +22,19 @@ end
 
 set -gx PATH $PATH $HOME/.dotnet/tools
 
-source (/usr/bin/starship init fish --print-full-init | psub)
+if command -q starship
+    source (/usr/bin/starship init fish --print-full-init | psub)
+end
+
+if command -q zoxide
+    zoxide init fish | source
+    function cd
+        z $argv && ls
+    end
+else
+    function cd
+        builtin cd $argv && ls
+    end
+end
+
+set -gx SSH_AUTH_SOCK "$HOME/.bitwarden-ssh-agent.sock"
