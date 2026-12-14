@@ -1,0 +1,85 @@
+# ==============================================================================
+# Includes
+
+# Optional split configuration
+# https://docs.noctalia.dev/umbriel/configuration/#include
+[include]
+files = [
+    "input.toml",
+    "keybinds.toml",
+    "rules.toml",
+]
+
+[include.optional]
+files = [
+    "local.toml",
+    "noctalia.toml",
+]
+
+# ==============================================================================
+# General
+# https://docs.noctalia.dev/umbriel/configuration/#general
+#
+[general]
+autostart = [
+    "noctalia",
+    "zen-browser",
+    "vesktop",
+    "easyeffects --hide-window --service-mode",
+    "nextcloud --background",
+]
+
+show_cheatsheet = false
+# Sharp X11 apps and games on scaled outputs; they see physical resolutions.
+xwayland_native_resolution = true
+
+# ==============================================================================
+# Appearance
+# https://docs.noctalia.dev/umbriel/appearance/
+
+[appearance]
+border_width = 4
+corner_radius = 12
+
+[workspaces]
+back_and_forth = true
+
+# ==============================================================================
+# Layer rules
+# https://docs.noctalia.dev/umbriel/layer-rules/
+[[layer_rule]]
+match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
+blur = true
+blur_ignore_alpha = 0.4
+blur_popups = true
+
+# Panels, the dock, notifications and OSDs open over windows, so they blur the
+# live content behind them. The bar and desktop widgets sit on the wallpaper and
+# keep the cached wallpaper blur.
+[[layer_rule]]
+match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$"
+blur_optimized = false
+
+# Keep notifications visible locally but absent from screenshots and recordings.
+# https://docs.noctalia.dev/umbriel/layer-rus/#hide-a-layer-from-screenshots
+[[layer_rule]]
+match.namespace = "^noctalia-notification$"
+block_capture = true
+
+# ==============================================================================
+# Overview
+# Built-in overview and animation values are used. The top-left hot corner opens
+# the overview after a short delay.
+# Overview: https://docs.noctalia.dev/umbriel/workspaces-overview/
+# Spread: https://docs.noctalia.dev/umbriel/spread-overview/
+# Animation: https://docs.noctalia.dev/umbriel/animation/
+[overview]
+titles = true # Window title along the bottom of each card.
+close_buttons = true # Close button on each card.
+
+# ==============================================================================
+# Animation
+# Shade over a window while a modal dialog is attached to it.
+[animation.dialogs]
+dim = 0.3
+

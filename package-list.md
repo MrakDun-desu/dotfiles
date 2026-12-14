@@ -8,10 +8,12 @@ stow
 
 audacity
 bat
+bitwarden
 btop
 bun
+cachy-update
+cachyos-gaming-meta
 calibre
-code
 docker
 docker-buildx
 docker-compose
@@ -20,36 +22,44 @@ eza
 fastfetch
 fd
 filelight
-flatseal
 fish
 fzf
 gamemode
 ghostty
 git-delta
-gwenview
-haruna
+goverlay
+handbrake
+mpv
+luciole
+helium-browser-bin
 joplin-desktop
+krita
 lact
 lazygit
 libreoffice-still
+mangohud
+maple-mono-nf-cn
 mission-center
 neovim
 nextcloud-client
+noctalia
+noctalia-greeter
+obs-studio
+opentabletdriver
 ripgrep
 steam
-syncthing
 tree-sitter-cli
-ttf-fantasque-nerd
-vkd3d
-vulkan-radeon
 vesktop-bin
+visual-studio-code-bin
 wl-clipboard
 yakuake
 yazi
+umbriel
 zed
 zen-browser-bin
 
 ## AUR
 
 an-anime-game-laucher-bin
+twintaillauncher-bin
 tetrio-desktop

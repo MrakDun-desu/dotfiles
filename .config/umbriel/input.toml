@@ -1,0 +1,24 @@
+# Input
+# https://docs.noctalia.dev/umbriel/input/
+#
+[input.keyboard]
+numlock_toggle = true
+layout = "us,sk(qwerty)"
+track_layout = "window"
+
+[input.mouse]
+accel_profile = "flat"
+
+# Focus can follow the pointer across tiled, floating, and pinned windows.
+#
+[input.focus]
+follows_mouse = "sloppy"
+follows_mouse_max_scroll = 0.3
+
+[input.touchpad.gestures.four_finger]
+up = "overview"
+
+[input.cursor]
+size = 24
+follows_focus = true
+hide_timeout_ms = 5000

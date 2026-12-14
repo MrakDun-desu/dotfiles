@@ -13,10 +13,10 @@ palette = 11=#f9e2af
 palette = 12=#89b4fa
 palette = 13=#f5c2e7
 palette = 14=#94e2d5
-palette = 15=#b4befe
+palette = 15=#a6adc8
 background = #1e1e2e
 foreground = #cdd6f4
-cursor-color = #babbf1
+cursor-color = #f5e0dc
 cursor-text = #1e1e2e
 selection-background = #585b70
 selection-foreground = #cdd6f4
