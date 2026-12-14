@@ -1,7 +1,7 @@
 // main monitor - has issues because of the 4k size
 // default mode - 4k 100hz, usable only with 1 monitor connected
-output "DP-2" {
-    mode "3840x2160@360.000"
+output "DP-3" {
+    mode "3840x2160@160.000"
     scale 1.5
     position x=0 y=0
 }

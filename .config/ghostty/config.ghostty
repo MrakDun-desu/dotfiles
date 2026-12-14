@@ -1,6 +1,4 @@
 theme = "Catppuccin Mocha"
 
-font-size = 11
-font-family = "Maple Mono NF CN"
-
-maximize = true
+font-size = 9
+font-family = "monospace"

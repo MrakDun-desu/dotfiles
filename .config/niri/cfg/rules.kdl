@@ -17,8 +17,8 @@ workspace "notes" {
 window-rule {
     geometry-corner-radius 16
     clip-to-geometry true
-    open-maximized true
     open-focused true
+    open-maximized true
 }
 window-rule {
     match app-id="zen" at-startup=false
@@ -35,11 +35,11 @@ window-rule {
 }
 window-rule {
     match app-id="com.mitchellh.ghostty"
-    open-maximized false
     opacity 0.8
     background-effect {
         blur true
     }
+    open-maximized false
 }
 window-rule {
     match app-id="steam"

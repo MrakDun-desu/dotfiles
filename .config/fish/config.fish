@@ -21,6 +21,7 @@ function y
 end
 
 set -gx PATH $PATH $HOME/.dotnet/tools
+set -gx PATH $PATH $HOME/.local/bin
 
 if command -q starship
     source (/usr/bin/starship init fish --print-full-init | psub)
