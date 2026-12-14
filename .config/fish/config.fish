@@ -37,5 +37,3 @@ else
         builtin cd $argv && ls
     end
 end
-
-set -gx SSH_AUTH_SOCK "$HOME/.bitwarden-ssh-agent.sock"
