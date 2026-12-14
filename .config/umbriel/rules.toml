@@ -130,7 +130,7 @@ default_fullscreen = false
 default_floating = true
 
 [[window_rule]]
-match.app_id = "code"
+match.app_id = "com.microsoft.VSCode"
 default_workspace = "coding"
 
 [[window_rule]]
