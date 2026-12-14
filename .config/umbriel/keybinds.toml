@@ -1,0 +1,128 @@
+# ==============================================================================
+# Keybinds
+# Syntax: https://docs.noctalia.dev/umbriel/keybinds/
+# Actions: https://docs.noctalia.dev/umbriel/actions/
+[keybinds]
+
+# Applications and session
+"Mod+Return"        = { action = "spawn ghostty", repeat = false }
+"Alt+Space"         = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Alt+Tab"           = { action = "spawn noctalia msg window-switcher", repeat = false }
+"Mod+V"             = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
+"Mod+Escape"        = "session-quit"
+"Mod+Shift+Escape"  = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+Space"         = "keyboard-layout-next"
+
+# Screenshots
+"Print"             = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Shift+Print"       = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
+"Mod+Print"         = { action = "spawn noctalia msg screenshot-window", repeat = false }
+
+# Media, volume and brightness keys from any input device, routed through the
+# Noctalia shell so its OSDs show. Safe while the session is locked.
+# https://docs.noctalia.dev/noctalia/compositor-settings/umbriel
+"XF86AudioRaiseVolume"  = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume"  = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute"         = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay"         = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext"         = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev"         = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86MonBrightnessUp"   = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# Focus and movement
+"Mod+Left"          = "window-focus-left"
+"Mod+Down"          = "window-focus-down"
+"Mod+Up"            = "window-focus-up"
+"Mod+Right"         = "window-focus-right"
+"Mod+H"             = "window-focus-left"
+"Mod+J"             = "window-focus-down"
+"Mod+K"             = "window-focus-up"
+"Mod+L"             = "window-focus-right"
+
+"Mod+Ctrl+Left"     = "column-move-left"
+"Mod+Ctrl+Down"     = "window-move-down"
+"Mod+Ctrl+Up"       = "window-move-up"
+"Mod+Ctrl+Right"    = "column-move-right"
+"Mod+Ctrl+H"        = "column-move-left"
+"Mod+Ctrl+J"        = "window-move-down"
+"Mod+Ctrl+K"        = "window-move-up"
+"Mod+Ctrl+L"        = "column-move-right"
+
+"Mod+Shift+Left"    = "output-focus-left"
+"Mod+Shift+Down"    = "output-focus-down"
+"Mod+Shift+Up"      = "output-focus-up"
+"Mod+Shift+Right"   = "output-focus-right"
+"Mod+Shift+H"       = "output-focus-left"
+"Mod+Shift+J"       = "output-focus-down"
+"Mod+Shift+K"       = "output-focus-up"
+"Mod+Shift+L"       = "output-focus-right"
+
+"Mod+Ctrl+Shift+Left"   = "column-move-to-output-left"
+"Mod+Ctrl+Shift+Down"   = "column-move-to-output-down"
+"Mod+Ctrl+Shift+Up"     = "column-move-to-output-up"
+"Mod+Ctrl+Shift+Right"  = "column-move-to-output-right"
+"Mod+Ctrl+Shift+H"      = "column-move-to-output-left"
+"Mod+Ctrl+Shift+J"      = "column-move-to-output-down"
+"Mod+Ctrl+Shift+K"      = "column-move-to-output-up"
+"Mod+Ctrl+Shift+L"      = "column-move-to-output-right"
+
+# Window state and layout
+"Mod+F"             = { action = "window-toggle-floating", repeat = false }
+"Mod+Shift+F"       = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+Ctrl+F"        = { action = "window-toggle-maximize", repeat = false }
+"Mod+Minus"         = "window-modify-primary-extent -0.05"
+"Mod+Equal"         = "window-modify-primary-extent +0.05"
+"Mod+Shift+Minus"   = "window-modify-secondary-extent -0.05"
+"Mod+Shift+Equal"   = "window-modify-secondary-extent +0.05"
+"Mod+Comma"         = "window-consume-left"
+"Mod+Period"        = "window-consume-right"
+"Mod+T"             = { action = "column-toggle-tabbed", repeat = false }
+"Mod+Alt+Right"     = "column-focus-tab-next"
+"Mod+Alt+Left"      = "column-focus-tab-previous"
+"Mod+O"             = { action = "overview-toggle", repeat = false }
+"Mod+Shift+O"       = { action = "overview-toggle spread", repeat = false }
+"Mod+Q"             = { action = "window-close", repeat = false }
+
+# Workspaces
+"Mod+1"             = "workspace-switch --index 1"
+"Mod+2"             = "workspace-switch --index 2"
+"Mod+3"             = "workspace-switch --index 3"
+"Mod+4"             = "workspace-switch --index 4"
+"Mod+5"             = "workspace-switch --index 5"
+"Mod+6"             = "workspace-switch --index 6"
+"Mod+7"             = "workspace-switch --index 7"
+"Mod+8"             = "workspace-switch --index 8"
+"Mod+9"             = "workspace-switch --index 9"
+"Mod+plus"          = "workspace-switch --index 1"
+"Mod+lcaron"        = "workspace-switch --index 2"
+"Mod+scaron"        = "workspace-switch --index 3"
+"Mod+ccaron"        = "workspace-switch --index 4"
+"Mod+tcaron"        = "workspace-switch --index 5"
+"Mod+zcaron"        = "workspace-switch --index 6"
+"Mod+yacute"        = "workspace-switch --index 7"
+"Mod+aacute"        = "workspace-switch --index 8"
+"Mod+iacute"        = "workspace-switch --index 9"
+
+"Mod+Shift+WheelUp"     = "workspace-previous"
+"Mod+Shift+WheelDown"   = "workspace-next"
+
+"Mod+Ctrl+1"        = "window-move-to-workspace --index 1"
+"Mod+Ctrl+2"        = "window-move-to-workspace --index 2"
+"Mod+Ctrl+3"        = "window-move-to-workspace --index 3"
+"Mod+Ctrl+4"        = "window-move-to-workspace --index 4"
+"Mod+Ctrl+5"        = "window-move-to-workspace --index 5"
+"Mod+Ctrl+6"        = "window-move-to-workspace --index 6"
+"Mod+Ctrl+7"        = "window-move-to-workspace --index 7"
+"Mod+Ctrl+8"        = "window-move-to-workspace --index 8"
+"Mod+Ctrl+9"        = "window-move-to-workspace --index 9"
+"Mod+Ctrl+plus"     = "window-move-to-workspace --index 1"
+"Mod+Ctrl+lcaron"   = "window-move-to-workspace --index 2"
+"Mod+Ctrl+scaron"   = "window-move-to-workspace --index 3"
+"Mod+Ctrl+ccaron"   = "window-move-to-workspace --index 4"
+"Mod+Ctrl+tcaron"   = "window-move-to-workspace --index 5"
+"Mod+Ctrl+zcaron"   = "window-move-to-workspace --index 6"
+"Mod+Ctrl+yacute"   = "window-move-to-workspace --index 7"
+"Mod+Ctrl+aacute"   = "window-move-to-workspace --index 8"
+"Mod+Ctrl+iacute"   = "window-move-to-workspace --index 9"
+

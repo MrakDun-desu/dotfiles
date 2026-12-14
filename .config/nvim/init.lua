@@ -68,7 +68,7 @@ vim.diagnostic.config({
         source = "if_many",
         spacing = 2,
     },
-    jump = { float = true },
+    jump = { on_jump = true },
 })
 
 if vim.g.vscode then
@@ -163,11 +163,12 @@ do
         },
     })
 
-    vim.pack.add({ gh("catppuccin/nvim") })
-    require("catppuccin").setup({
-        flavour = "mocha",
-    })
-    vim.cmd.colorscheme("catppuccin")
+    -- vim.pack.add({ gh("catppuccin/nvim") })
+    -- require("catppuccin").setup({
+    --     flavour = "mocha",
+    -- })
+    -- vim.cmd.colorscheme("catppuccin")
+    vim.pack.add({ gh("RRethy/base16-nvim") })
 
     vim.pack.add({ gh("folke/which-key.nvim") })
     require("which-key").setup({
@@ -619,4 +620,9 @@ do
             end
         end,
     })
+end
+
+local ok, matugen = pcall(require, "matugen")
+if ok then
+    matugen.setup()
 end

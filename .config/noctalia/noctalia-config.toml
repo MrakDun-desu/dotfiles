@@ -1,0 +1,174 @@
+[audio]
+enable_overdrive = true
+
+[bar.default]
+capsule = true
+capsule_border = "primary"
+capsule_border_width = 0.5
+capsule_padding = 5.0
+capsule_radius = 10
+capsule_thickness = 0.7
+start = [
+    "clock",
+    "date",
+    "cpu",
+    "ram",
+    "network_rx",
+    "active_window"
+]
+center = [ "workspaces" ]
+end = [
+    "media",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "notifications",
+    "tray",
+    "session"
+]
+concave_edge_corners = false
+margin_ends = 8
+padding = 6
+panel_overlap = -1
+radius = 16
+radius_top_left = 0
+radius_top_right = 0
+thickness = 32
+
+[bluetooth]
+connection_notifications = true
+
+[brightness]
+enable_ddcutil = true
+enable_scheduled_brightness = true
+scheduled_day_brightness = 0.7
+
+    [brightness.monitor.DP-3]
+    scheduled_day_brightness = 0.5
+    scheduled_night_brightness = 0.3
+
+[control_center.calendar]
+show_events_card = false
+
+[desktop_widgets]
+enabled = false
+
+[dock]
+auto_hide = true
+enabled = true
+radius = 32
+reserve_space = false
+show_dots = true
+show_instance_count = false
+
+[location]
+address = "Brno, Czechia"
+
+[nightlight]
+enabled = true
+
+[notification]
+filter_order = [ "filter" ]
+layer = "overlay"
+monitors = [ "DP-1" ]
+
+    [notification.filter.filter]
+    allow_permanent = true
+    allowed_urgencies = [ "critical" ]
+    bypass_dnd = false
+    enabled = true
+    match = "cachy-update"
+    play_sound = true
+    save_history = true
+    show_toast = true
+
+[plugins]
+enabled = [ "noctalia/kaomoji" ]
+
+[shell]
+password_style = "random"
+polkit_agent = true
+umbriel_audio_provider_enabled = true
+
+    [shell.screenshot]
+    annotate = true
+    confirm_region = true
+    format = "webp"
+    save_to_file = false
+
+    [[shell.session.actions]]
+    action = "logout"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "2"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "lock_and_suspend"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "3"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "reboot"
+    countdown_seconds = 3.0
+    enabled = true
+    shortcut = "4"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "shutdown"
+    countdown_seconds = 3.0
+    enabled = true
+    shortcut = "5"
+    variant = "destructive"
+
+[templates.nvim-base16]
+input_path = "~/.config/nvim/lua/matugen-template.lua"
+output_path = "~/.config/nvim/lua/matugen.lua"
+post_hook = "pkill -SIGUSR1 nvim"
+
+[theme]
+community_palette = "Catppuccin Mocha Mauve-Lavender"
+mode = "dark"
+source = "community"
+
+    [theme.templates]
+    builtin_ids = [
+        "btop",
+        "gtk3",
+        "gtk4",
+        "ghostty",
+        "kcolorscheme",
+        "luciole",
+        "qt",
+        "umbriel"
+    ]
+
+    community_ids = [
+        "claude-code",
+        "zen-browser",
+        "discord",
+        "neovim",
+        "vscode",
+        "zed",
+        "fastfetch",
+        "qbittorrent",
+        "bat",
+        "eza",
+        "fzf",
+        "lazygit",
+        "starship",
+        "yazi"
+    ]
+
+[wallpaper]
+directory = "/home/mrak/Pictures/Wallpapers"
+
+    [wallpaper.default]
+    path = "/home/mrak/Pictures/Wallpapers/mari_basil.jpg"
+
+[widget.network]
+show_label = false
