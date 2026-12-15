@@ -9,8 +9,6 @@ track_layout = "window"
 [input.mouse]
 accel_profile = "flat"
 
-# Focus can follow the pointer across tiled, floating, and pinned windows.
-#
 [input.focus]
 follows_mouse = "sloppy"
 follows_mouse_max_scroll = 0.3
@@ -22,3 +20,4 @@ up = "overview"
 size = 24
 follows_focus = true
 hide_timeout_ms = 5000
+warp_on_open = true
