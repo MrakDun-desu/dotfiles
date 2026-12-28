@@ -38,7 +38,6 @@ lact
 lazygit
 libreoffice-still
 mangohud
-maple-mono-nf-cn
 mission-center
 neovim
 nextcloud-client
@@ -48,11 +47,11 @@ obs-studio
 opentabletdriver
 ripgrep
 steam
+starship
 tree-sitter-cli
+udiskie
 vesktop-bin
-visual-studio-code-bin
 wl-clipboard
-yakuake
 yazi
 umbriel
 zed
@@ -63,3 +62,5 @@ zen-browser-bin
 an-anime-game-laucher-bin
 twintaillauncher-bin
 tetrio-desktop
+visual-studio-code-bin
+maple-mono-nf-cn

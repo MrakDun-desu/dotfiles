@@ -2,33 +2,27 @@
 # Named workspaces
 [[workspace]]
 name = "chat"
-home_output = "DP-1"
+
+[[workspace]]
+name = "browser"
+layout.mode = "master"
+order = 1
 
 [[workspace]]
 name = "obs"
-home_output = "DP-1"
 persistent = false
 layout.mode = "stacking"
 
 [[workspace]]
 name = "notes"
-home_output = "DP-1"
 persistent = false
 
 [[workspace]]
-name = "browser"
-home_output = "DP-3"
-layout.mode = "master"
-order = 1
-
-[[workspace]]
 name = "gaming"
-home_output = "DP-3"
 persistent = false
 
 [[workspace]]
 name = "coding"
-home_output = "DP-3"
 persistent = false
 layout.mode = "dwindle"
 

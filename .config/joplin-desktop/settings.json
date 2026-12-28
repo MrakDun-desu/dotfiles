@@ -7,7 +7,7 @@
 	"locale": "en_US",
 	"theme": 5,
 	"preferredDarkTheme": 5,
-	"markdown.plugin.softbreaks": true,
+	"markdown.plugin.softbreaks": false,
 	"markdown.plugin.typographer": false,
 	"markdown.plugin.sub": true,
 	"markdown.plugin.sup": true,

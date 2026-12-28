@@ -1,0 +1,1855 @@
+2026-12-28 14:45:48: Performance: main: Start at 0.85s
+2026-12-28 14:45:48: Performance: app/start: Start at 0.88s
+2026-12-28 14:45:48: Performance: BaseApplication/start: Start at 0.88s
+2026-12-28 14:45:48: App: Profile directory: /home/mrak/.config/joplin-desktop
+2026-12-28 14:45:48: App: Root profile directory: /home/mrak/.config/joplin-desktop
+2026-12-28 14:45:48: Database was open successfully
+2026-12-28 14:45:48: sqlite-vec extension loaded
+2026-12-28 14:45:48: Checking for database schema update...
+2026-12-28 14:45:49: Current database version <null>
+2026-12-28 14:45:49: Upgrading database from version 0
+2026-12-28 14:45:49: Converting database to version 1
+2026-12-28 14:45:49: Converting database to version 2
+2026-12-28 14:45:49: Converting database to version 3
+2026-12-28 14:45:49: Converting database to version 4
+2026-12-28 14:45:49: Converting database to version 5
+2026-12-28 14:45:49: Converting database to version 6
+2026-12-28 14:45:49: Converting database to version 7
+2026-12-28 14:45:49: Converting database to version 8
+2026-12-28 14:45:49: Converting database to version 9
+2026-12-28 14:45:49: Converting database to version 10
+2026-12-28 14:45:49: Converting database to version 11
+2026-12-28 14:45:49: Converting database to version 12
+2026-12-28 14:45:49: Converting database to version 13
+2026-12-28 14:45:49: Converting database to version 14
+2026-12-28 14:45:49: Converting database to version 15
+2026-12-28 14:45:49: Converting database to version 16
+2026-12-28 14:45:49: Converting database to version 17
+2026-12-28 14:45:49: Converting database to version 18
+2026-12-28 14:45:49: Converting database to version 19
+2026-12-28 14:45:49: Converting database to version 20
+2026-12-28 14:45:49: Converting database to version 21
+2026-12-28 14:45:49: Converting database to version 22
+2026-12-28 14:45:49: Converting database to version 23
+2026-12-28 14:45:49: Converting database to version 24
+2026-12-28 14:45:49: Converting database to version 25
+2026-12-28 14:45:49: Converting database to version 26
+2026-12-28 14:45:49: Converting database to version 27
+2026-12-28 14:45:49: Converting database to version 28
+2026-12-28 14:45:49: Converting database to version 29
+2026-12-28 14:45:49: Converting database to version 30
+2026-12-28 14:45:49: Converting database to version 31
+2026-12-28 14:45:49: Converting database to version 32
+2026-12-28 14:45:49: Converting database to version 33
+2026-12-28 14:45:49: Converting database to version 34
+2026-12-28 14:45:49: Migration failed with fallback and will not be repeated - saving version number
+2026-12-28 14:45:49: Converting database to version 35
+2026-12-28 14:45:49: Converting database to version 36
+2026-12-28 14:45:49: Converting database to version 37
+2026-12-28 14:45:49: Converting database to version 38
+2026-12-28 14:45:49: Converting database to version 39
+2026-12-28 14:45:49: Converting database to version 40
+2026-12-28 14:45:49: Converting database to version 41
+2026-12-28 14:45:49: Converting database to version 42
+2026-12-28 14:45:49: Converting database to version 43
+2026-12-28 14:45:49: Converting database to version 44
+2026-12-28 14:45:49: Converting database to version 45
+2026-12-28 14:45:49: Converting database to version 46
+2026-12-28 14:45:49: Converting database to version 47
+2026-12-28 14:45:49: Converting database to version 48
+2026-12-28 14:45:49: Converting database to version 49
+2026-12-28 14:45:49: Converting database to version 50
+2026-12-28 14:45:49: Converting database to version 51
+2026-12-28 14:45:49: Converting database to version 52
+2026-12-28 14:45:49: Converting database to version 53
+2026-12-28 14:45:49: Converting database to version 54
+2026-12-28 14:45:50: New version: 54. Previously recorded version: 0
+2026-12-28 14:45:50: Initializing tables...
+2026-12-28 14:45:50: KeychainService: Driver unsupported:electron-safeStorage
+2026-12-28 14:45:50: KeychainService: Driver unsupported:node-keytar
+2026-12-28 14:45:50: KeychainService: checking if keychain supported
+2026-12-28 14:45:50: KeychainService: Failed to start in read-only mode -- no supported drivers found.
+2026-12-28 14:45:50: e2ee/utils: Master password is not set - trying to get it from the active master key...
+2026-12-28 14:45:50: handleSyncStartupOperation: Processing operation: 0
+2026-12-28 14:45:50: App: Client ID: 5455750c180044b1adcdfae5d0dda8d1
+2026-12-28 14:45:50: First start: detected locale as en_US
+2026-12-28 14:45:50: models/Setting: Skipping all default migrations...
+2026-12-28 14:45:50: e2ee/utils: Trying to load 0 master keys...
+2026-12-28 14:45:50: e2ee/utils: Loaded master keys: 0
+2026-12-28 14:45:50: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:45:50: permanentlyDeleteOldData: Processing items older than 7776000000ms...
+2026-12-28 14:45:50: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:45:50: permanentlyDeleteOldData: Items to permanently delete: {"folderIds":[],"noteIds":[]}
+2026-12-28 14:45:50: Running migration: 20
+2026-12-28 14:45:50: DeleteAction: MigrationService: ; Item IDs: 1
+2026-12-28 14:45:50: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:45:50: Running migration: 27
+2026-12-28 14:45:50: DeleteAction: MigrationService: ; Item IDs: 2
+2026-12-28 14:45:50: Running migration: 33
+2026-12-28 14:45:50: Performance: SearchEngine/syncTables: Start at 2.23s
+2026-12-28 14:45:50: SearchEngine: Updating FTS table...
+2026-12-28 14:45:50: Updating items_normalized from {"updated_time":0,"id":""}
+2026-12-28 14:45:50: SearchEngine: Updated FTS table in 3ms. Inserted: 0. Deleted: 0
+2026-12-28 14:45:50: Performance: SearchEngine/syncTables: End at 2.34s (took 107.3ms)
+2026-12-28 14:45:50: DeleteAction: MigrationService: ; Item IDs: 3
+2026-12-28 14:45:50: Running migration: 35
+2026-12-28 14:45:50: Performance: SearchEngine/syncTables: Start at 2.35s
+2026-12-28 14:45:50: SearchEngine: Updating FTS table...
+2026-12-28 14:45:50: Updating items_normalized from {"updated_time":0,"id":""}
+2026-12-28 14:45:50: SearchEngine: Updated FTS table in 2ms. Inserted: 0. Deleted: 0
+2026-12-28 14:45:50: Performance: SearchEngine/syncTables: End at 2.46s (took 105.1ms)
+2026-12-28 14:45:50: DeleteAction: MigrationService: ; Item IDs: 4
+2026-12-28 14:45:50: Running migration: 42
+2026-12-28 14:45:50: DeleteAction: MigrationService: ; Item IDs: 5
+2026-12-28 14:45:50: Performance: BaseApplication/start: End at 2.48s (took [[ 1.6s ]])
+2026-12-28 14:45:50: App: "syncInfoCache" was changed - setting up encryption related code
+2026-12-28 14:45:50: e2ee/utils: Trying to load 0 master keys...
+2026-12-28 14:45:50: e2ee/utils: Loaded master keys: 0
+2026-12-28 14:45:50: App: "syncInfoCache" was changed - setting up encryption related code
+2026-12-28 14:45:50: e2ee/utils: Trying to load 0 master keys...
+2026-12-28 14:45:50: e2ee/utils: Loaded master keys: 0
+2026-12-28 14:45:50: App: "syncInfoCache" was changed - setting up encryption related code
+2026-12-28 14:45:50: e2ee/utils: Trying to load 0 master keys...
+2026-12-28 14:45:50: e2ee/utils: Loaded master keys: 0
+2026-12-28 14:45:50: Performance: app/set up extra debug logging: Start at 2.49s
+2026-12-28 14:45:50: app.start: doing regular boot
+2026-12-28 14:45:50: Performance: app/set up extra debug logging: End at 2.49s (took 0.4ms)
+2026-12-28 14:45:50: Performance: app/set up registry: Start at 2.49s
+2026-12-28 14:45:50: Performance: app/set up registry: End at 2.49s (took 0.1ms)
+2026-12-28 14:45:50: Performance: app/set up auto updater: Start at 2.49s
+2026-12-28 14:45:50: App: Setting up auto-updater service...
+2026-12-28 14:45:50: Performance: app/set up auto updater: End at 2.49s (took 0.1ms)
+2026-12-28 14:45:50: Performance: app/set up AlarmService: Start at 2.49s
+2026-12-28 14:45:50: Performance: app/set up AlarmService: End at 2.49s (took 0.1ms)
+2026-12-28 14:45:50: Performance: app/set up custom protocol handler: Start at 2.49s
+2026-12-28 14:45:50: Performance: app/set up custom protocol handler: End at 2.49s (took 1.3ms)
+2026-12-28 14:45:50: Performance: app/initialize PluginManager, redux, CommandService, and KeymapService: Start at 2.49s
+2026-12-28 14:45:50: Performance: app/initialize PluginManager, redux, CommandService, and KeymapService: End at 2.5s (took 8.8ms)
+2026-12-28 14:45:50: Performance: app/initialize PerFolderSortOrderService: Start at 2.5s
+2026-12-28 14:45:50: Performance: app/initialize PerFolderSortOrderService: End at 2.5s (took 1.1ms)
+2026-12-28 14:45:50: Performance: app/dispatch initial settings: Start at 2.5s
+2026-12-28 14:45:50: OcrService: Starting background service...
+2026-12-28 14:45:50: Performance: app/dispatch initial settings: End at 2.51s (took 9.7ms)
+2026-12-28 14:45:50: Performance: app/update folders and tags: Start at 2.51s
+2026-12-28 14:45:50: App: "syncInfoCache" was changed - setting up encryption related code
+2026-12-28 14:45:50: e2ee/utils: Trying to load 0 master keys...
+2026-12-28 14:45:50: e2ee/utils: Loaded master keys: 0
+2026-12-28 14:45:50: App: "syncInfoCache" was changed - setting up encryption related code
+2026-12-28 14:45:50: e2ee/utils: Trying to load 0 master keys...
+2026-12-28 14:45:50: e2ee/utils: Loaded master keys: 0
+2026-12-28 14:45:50: App: "syncInfoCache" was changed - setting up encryption related code
+2026-12-28 14:45:50: e2ee/utils: Trying to load 0 master keys...
+2026-12-28 14:45:50: e2ee/utils: Loaded master keys: 0
+2026-12-28 14:45:50: OcrService: Found 0 resources to process...
+2026-12-28 14:45:50: Performance: app/update folders and tags: End at 2.54s (took 27ms)
+2026-12-28 14:45:50: Performance: app/set up custom CSS: Start at 2.54s
+2026-12-28 14:45:50: Performance: app/set up custom CSS: End at 2.54s (took 0.8ms)
+2026-12-28 14:45:50: Performance: app/send initial selection to redux: Start at 2.54s
+2026-12-28 14:45:50: Performance: app/send initial selection to redux: End at 2.55s (took 10.2ms)
+2026-12-28 14:45:50: Performance: app/initializeUserFetcher: Start at 2.55s
+2026-12-28 14:45:50: Performance: app/initializeUserFetcher: End at 2.55s (took 0.3ms)
+2026-12-28 14:45:50: Performance: app/updateTray: Start at 2.55s
+2026-12-28 14:45:50: Performance: app/updateTray: End at 2.55s (took 1.2ms)
+2026-12-28 14:45:50: Performance: app/set main window state: Start at 2.55s
+2026-12-28 14:45:50: Performance: app/set main window state: End at 2.55s (took 3.7ms)
+2026-12-28 14:45:50: Performance: app/complete pending Joplin Cloud auth: Start at 2.55s
+2026-12-28 14:45:50: Performance: app/complete pending Joplin Cloud auth: End at 2.55s (took 0.2ms)
+2026-12-28 14:45:50: Performance: app/start maintenance tasks: Start at 2.55s
+2026-12-28 14:45:50: Performance: ShareService/maintenance: Start at 2.55s
+2026-12-28 14:45:50: Performance: ShareService/maintenance: End at 2.55s (took 0.1ms)
+2026-12-28 14:45:50: Performance: app/start maintenance tasks: End at 2.55s (took 0.6ms)
+2026-12-28 14:45:50: Performance: app/set up ClipperServer: Start at 2.55s
+2026-12-28 14:45:50: Performance: app/set up ClipperServer: End at 2.55s (took 0.3ms)
+2026-12-28 14:45:50: Performance: app/set up external edit watchers: Start at 2.55s
+2026-12-28 14:45:50: Performance: app/set up external edit watchers: End at 2.55s (took 0.3ms)
+2026-12-28 14:45:50: Performance: app/listen for main process events: Start at 2.55s
+2026-12-28 14:45:50: Performance: app/listen for main process events: End at 2.56s (took 2.1ms)
+2026-12-28 14:45:50: Performance: app/initPluginService: Start at 2.56s
+2026-12-28 14:45:50: PluginService: Extracting plugin: io.github.jackgruber.backup
+2026-12-28 14:45:50: PluginService: Loading plugin from /home/mrak/.config/joplin-desktop/cache/io.github.jackgruber.backup
+2026-12-28 14:45:50: PluginService: Loading full plugin: io.github.jackgruber.backup
+2026-12-28 14:45:50: PluginService: Using already extracted plugin: io.github.jackgruber.backup
+2026-12-28 14:45:50: PluginService: Loading plugin from /home/mrak/.config/joplin-desktop/cache/io.github.jackgruber.backup
+2026-12-28 14:45:50: PluginService: Extracting plugin: io.github.personalizedrefrigerator.js-draw
+2026-12-28 14:45:50: PluginService: Loading plugin from /home/mrak/.config/joplin-desktop/cache/io.github.personalizedrefrigerator.js-draw
+2026-12-28 14:45:50: PluginService: Loading full plugin: io.github.personalizedrefrigerator.js-draw
+2026-12-28 14:45:50: PluginService: Using already extracted plugin: io.github.personalizedrefrigerator.js-draw
+2026-12-28 14:45:50: PluginService: Loading plugin from /home/mrak/.config/joplin-desktop/cache/io.github.personalizedrefrigerator.js-draw
+2026-12-28 14:45:50: Performance: app/initPluginService: End at 2.66s (took 105.5ms)
+2026-12-28 14:45:50: Performance: app/setupContextMenu: Start at 2.66s
+2026-12-28 14:45:50: Performance: app/setupContextMenu: End at 2.68s (took 12.8ms)
+2026-12-28 14:45:50: Performance: app/set up SpellCheckerService: Start at 2.68s
+2026-12-28 14:45:50: SpellCheckerServiceDriverNative: Set effective languages to ""
+2026-12-28 14:45:50: SpellCheckerServiceDriverNative: Set effective languages to "en-US"
+2026-12-28 14:45:50: Performance: app/set up SpellCheckerService: End at 2.69s (took 16.9ms)
+2026-12-28 14:45:50: Performance: app/listen for resource events: Start at 2.69s
+2026-12-28 14:45:50: Performance: app/listen for resource events: End at 2.69s (took 0.1ms)
+2026-12-28 14:45:50: Performance: app/listen for note lock session events: Start at 2.69s
+2026-12-28 14:45:50: Performance: app/listen for note lock session events: End at 2.69s (took 0ms)
+2026-12-28 14:45:50: Performance: app/setupOcrService: Start at 2.69s
+2026-12-28 14:45:50: Performance: app/setupOcrService: End at 2.69s (took 0.1ms)
+2026-12-28 14:45:50: Performance: app/start: End at 2.69s (took [[ 1.81s ]])
+2026-12-28 14:45:50: Performance: main: End at 2.84s (took [[ 1.99s ]])
+2026-12-28 14:45:50: joplin.plugins: Starting plugin: io.github.jackgruber.backup
+2026-12-28 14:45:50: OcrService: 0 resources have been processed.
+2026-12-28 14:45:50: joplin.plugins: Starting plugin: io.github.personalizedrefrigerator.js-draw
+2026-12-28 14:45:50: useFormNote: Sync has finished and note has never been changed - reloading it
+2026-12-28 14:45:50: useFormNote: [warn] Trying to reload note that has been deleted: <null>
+2026-12-28 14:45:50: OcrService: Found 1 resources to process...
+2026-12-28 14:45:51: joplin.plugins: Finished running onStart handler: io.github.personalizedrefrigerator.js-draw (Took 158ms)
+2026-12-28 14:45:51: OcrService: Processing resource 1 / 1: 6d02af8725084c4c9df1d11557559c91 (type image/png)...
+2026-12-28 14:45:51: OcrService: Processing resource 2 / 1: e35748a26d3441c78c7330187f79b723 (type image/png)...
+2026-12-28 14:45:51: useFormNote: Sync has finished and note has never been changed - reloading it
+2026-12-28 14:45:51: OcrService: Processing resource 3 / 1: 870e856d863841138ef990bfc171cc68 (type image/png)...
+2026-12-28 14:45:51: Performance: DecryptionWorker/start: Start at 3.57s
+2026-12-28 14:45:51: DecryptionWorker: cannot start because no master key is currently loaded.
+2026-12-28 14:45:51: Performance: DecryptionWorker/start: End at 3.57s (took 0.6ms)
+2026-12-28 14:45:51: Preparing scheduled sync
+2026-12-28 14:45:51: Starting scheduled sync
+2026-12-28 14:45:51: Synchronizer: Sync: starting: Starting synchronisation to target 5... supportsAccurateTimestamp = false; supportsMultiPut = false} [1798465551457]
+2026-12-28 14:45:51: Synchronizer: Indexing resources...
+2026-12-28 14:45:51: ResourceService::indexNoteResources: Start
+2026-12-28 14:45:51: Performance: ResourceService/indexNoteResources: Start at 3.58s
+2026-12-28 14:45:51: joplin.plugins: Finished running onStart handler: io.github.jackgruber.backup (Took 691ms)
+2026-12-28 14:45:51: Performance: ResourceService/indexNoteResources: End at 3.72s (took 145.2ms)
+2026-12-28 14:45:51: ResourceService::indexNoteResources: Completed
+2026-12-28 14:45:51: Performance: ShareService/maintenance: Start at 3.72s
+2026-12-28 14:45:51: Performance: ShareService/maintenance: End at 3.72s (took 0ms)
+2026-12-28 14:45:52: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":"07b88fd1e0b544498134179ddd82f7e0","windowId":"default"}
+2026-12-28 14:45:52: Synchronizer: [error] Error: GET info.json: No public access to this resource., This request is not for a federated calendar, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured, No 'Authorization: Bearer' header found. Either the client didn't send one, or the server is mis-configured, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured (Exception Sabre\DAV\Exception\NotAuthenticated) (401): <?xml version="1.0" encoding="utf-8"?>
+<d:error xmlns:d="DAV:" xmlns:s="http://sabredav.org/ns">
+  <s:exception>Sabre\DAV\Exception\NotAuthenticated</s:exception>
+  <s:message>No public access to this resource., This request is not for a federated calendar, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured, No 'Authorization: Bearer' header found. Either the client didn't send one, or the server is mis-configured, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured</s:message>
+</d:error>
+
+Code: 401
+Error: GET info.json: No public access to this resource., This request is not for a federated calendar, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured, No 'Authorization: Bearer' header found. Either the client didn't send one, or the server is mis-configured, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured (Exception Sabre\DAV\Exception\NotAuthenticated) (401): <?xml version="1.0" encoding="utf-8"?>
+<d:error xmlns:d="DAV:" xmlns:s="http://sabredav.org/ns">
+  <s:exception>Sabre\DAV\Exception\NotAuthenticated</s:exception>
+  <s:message>No public access to this resource., This request is not for a federated calendar, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured, No 'Authorization: Bearer' header found. Either the client didn't send one, or the server is mis-configured, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured</s:message>
+</d:error>
+
+    at newError (file:///usr/lib/joplin-desktop/lib/WebDavApi.ts:517:11)
+    at WebDavApi.exec (file:///usr/lib/joplin-desktop/lib/WebDavApi.ts:544:11)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at FileApiDriverWebDav.get (file:///usr/lib/joplin-desktop/lib/file-api-driver-webdav.js:168:21)
+    at tryAndRepeat (file:///usr/lib/joplin-desktop/lib/file-api.ts:102:19)
+    at fetchSyncInfo (file:///usr/lib/joplin-desktop/lib/services/synchronizer/syncInfoUtils.ts:137:29)
+    at Synchronizer.start (file:///usr/lib/joplin-desktop/lib/Synchronizer.ts:543:22)
+    at timeoutCallback (file:///usr/lib/joplin-desktop/lib/registry.ts:209:21)
+2026-12-28 14:45:52: Synchronizer: Req 14:45:52: GET https://vivicloud.cc/remote.php/dav/files/Murakella/Joplin/info.json {"headers":{"Cache-Control":"no-store","User-Agent":"Joplin/1.0"},"ignoreTlsErrors":false,"timeout":120000,"maxRetry":0}
+2026-12-28 14:45:52: Synchronizer: Res 14:45:52: <?xml version="1.0" encoding="utf-8"?>
+<d:error xmlns:d="DAV:" xmlns:s="http://sabredav.org/ns">
+  <s:exception>Sabre\DAV\Exception\NotAuthenticated</s:exception>
+  <s:message>No public access to this resource., This request is not for a federated calendar, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured, No 'Authorization: Bearer' header found. Either the client didn't send one, or the server is mis-configured, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured</s:message>
+</d:error>
+
+2026-12-28 14:45:52: Synchronizer: Sync: finished: Synchronisation finished [1798465551457]
+2026-12-28 14:45:52: Synchronizer: Operations completed: 
+2026-12-28 14:45:52: Synchronizer: Total folders: 1
+2026-12-28 14:45:52: Synchronizer: Total notes: 5
+2026-12-28 14:45:52: Synchronizer: Total resources: 3
+2026-12-28 14:45:52: Synchronizer: [warn] There was some errors:
+2026-12-28 14:45:52: Synchronizer: [warn] Error: GET info.json: No public access to this resource., This request is not for a federated calendar, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured, No 'Authorization: Bearer' header found. Either the client didn't send one, or the server is mis-configured, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured (Exception Sabre\DAV\Exception\NotAuthenticated) (401): <?xml version="1.0" encoding="utf-8"?>
+<d:error xmlns:d="DAV:" xmlns:s="http://sabredav.org/ns">
+  <s:exception>Sabre\DAV\Exception\NotAuthenticated</s:exception>
+  <s:message>No public access to this resource., This request is not for a federated calendar, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured, No 'Authorization: Bearer' header found. Either the client didn't send one, or the server is mis-configured, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured</s:message>
+</d:error>
+
+Code: 401
+Error: GET info.json: No public access to this resource., This request is not for a federated calendar, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured, No 'Authorization: Bearer' header found. Either the client didn't send one, or the server is mis-configured, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured (Exception Sabre\DAV\Exception\NotAuthenticated) (401): <?xml version="1.0" encoding="utf-8"?>
+<d:error xmlns:d="DAV:" xmlns:s="http://sabredav.org/ns">
+  <s:exception>Sabre\DAV\Exception\NotAuthenticated</s:exception>
+  <s:message>No public access to this resource., This request is not for a federated calendar, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured, No 'Authorization: Bearer' header found. Either the client didn't send one, or the server is mis-configured, No 'Authorization: Basic' header found. Either the client didn't send one, or the server is misconfigured</s:message>
+</d:error>
+
+    at newError (file:///usr/lib/joplin-desktop/lib/WebDavApi.ts:517:11)
+    at WebDavApi.exec (file:///usr/lib/joplin-desktop/lib/WebDavApi.ts:544:11)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at FileApiDriverWebDav.get (file:///usr/lib/joplin-desktop/lib/file-api-driver-webdav.js:168:21)
+    at tryAndRepeat (file:///usr/lib/joplin-desktop/lib/file-api.ts:102:19)
+    at fetchSyncInfo (file:///usr/lib/joplin-desktop/lib/services/synchronizer/syncInfoUtils.ts:137:29)
+    at Synchronizer.start (file:///usr/lib/joplin-desktop/lib/Synchronizer.ts:543:22)
+    at timeoutCallback (file:///usr/lib/joplin-desktop/lib/registry.ts:209:21)
+2026-12-28 14:45:52: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:45:52: Updating all notifications...
+2026-12-28 14:45:52: Garbage collecting alarms...
+2026-12-28 14:45:52: RevisionService: runInBackground: Starting background service with revision collection interval 600000
+2026-12-28 14:45:53: OcrDriverTesseract: Created worker: 1
+2026-12-28 14:45:53: Performance: DecryptionWorker/start: Start at 5.52s
+2026-12-28 14:45:53: DecryptionWorker: cannot start because no master key is currently loaded.
+2026-12-28 14:45:53: Performance: DecryptionWorker/start: End at 5.52s (took 0.4ms)
+2026-12-28 14:45:53: OcrDriverTesseract: Created worker: 2
+2026-12-28 14:45:53: RepositoryApi: findWorkingMirror: Using: https://raw.githubusercontent.com/joplin/plugins/master
+2026-12-28 14:45:54: RepositoryApi: findWorkingMirror: Using: https://raw.githubusercontent.com/joplin/plugins/master
+2026-12-28 14:45:54: OcrDriverTesseract: Created worker: 3
+2026-12-28 14:45:54: ResourceService::indexNoteResources: Start
+2026-12-28 14:45:54: Performance: ResourceService/indexNoteResources: Start at 6.69s
+2026-12-28 14:45:54: OcrService: 3 resources have been processed.
+2026-12-28 14:45:54: Performance: ResourceService/indexNoteResources: End at 6.79s (took 100.8ms)
+2026-12-28 14:45:54: ResourceService::indexNoteResources: Completed
+2026-12-28 14:45:56: RevisionService: maintenance: Starting...
+2026-12-28 14:45:56: RevisionService: maintenance: Service is enabled
+2026-12-28 14:45:56: RevisionService: collectRevisions: Created revisions for 0 notes
+2026-12-28 14:45:56: RevisionService: maintenance: Done in 172ms
+2026-12-28 14:46:00: Performance: SearchEngine/syncTables: Start at 12.22s
+2026-12-28 14:46:00: SearchEngine: Updating FTS table...
+2026-12-28 14:46:00: Updating items_normalized from {"updated_time":0,"id":""}
+2026-12-28 14:46:00: SearchEngine: Updated FTS table in 118ms. Inserted: 8. Deleted: 0
+2026-12-28 14:46:00: Performance: SearchEngine/syncTables: End at 12.43s (took 218.7ms)
+2026-12-28 14:46:11: config-shared: Sync settings have been changed - scheduling a sync
+2026-12-28 14:46:11: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":"07b88fd1e0b544498134179ddd82f7e0","windowId":"default"}
+2026-12-28 14:46:11: useFormNote: Sync has finished and note has never been changed - reloading it
+2026-12-28 14:46:18: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":null,"windowId":"default"}
+2026-12-28 14:46:18: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":"07b88fd1e0b544498134179ddd82f7e0","windowId":"default"}
+2026-12-28 14:46:21: ResourceService::indexNoteResources: Start
+2026-12-28 14:46:21: Performance: ResourceService/indexNoteResources: Start at 33.61s
+2026-12-28 14:46:21: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":null,"windowId":"default"}
+2026-12-28 14:46:21: Performance: ResourceService/indexNoteResources: End at 33.87s (took 0.26s)
+2026-12-28 14:46:21: ResourceService::indexNoteResources: Completed
+2026-12-28 14:46:21: Performance: ResourceService/deleteOrphanResources: Start at 33.87s
+2026-12-28 14:46:21: ResourceService::deleteOrphanResources: []
+2026-12-28 14:46:21: Performance: ResourceService/deleteOrphanResources: End at 33.87s (took 0.4ms)
+2026-12-28 14:46:22: Preparing scheduled sync
+2026-12-28 14:46:22: Starting scheduled sync
+2026-12-28 14:46:22: Synchronizer: Sync: starting: Starting synchronisation to target 5... supportsAccurateTimestamp = false; supportsMultiPut = false} [1798465582833]
+2026-12-28 14:46:22: Synchronizer: Indexing resources...
+2026-12-28 14:46:22: ResourceService::indexNoteResources: Start
+2026-12-28 14:46:22: Performance: ResourceService/indexNoteResources: Start at 34.95s
+2026-12-28 14:46:22: Performance: ResourceService/indexNoteResources: End at 35.05s (took 101.9ms)
+2026-12-28 14:46:22: ResourceService::indexNoteResources: Completed
+2026-12-28 14:46:22: Performance: ShareService/maintenance: Start at 35.05s
+2026-12-28 14:46:22: Performance: ShareService/maintenance: End at 35.05s (took 0ms)
+2026-12-28 14:46:23: Synchronizer: Sync target remote info: {"version":3,"e2ee":{"value":false,"updatedTime":0},"activeMasterKeyId":{"value":"","updatedTime":0},"masterKeys":[],"noteLockKey":null,"ppk":{"value":null,"updatedTime":0},"appMinVersion":"3.7.0","revisionServiceEnabled":{"value":true,"updatedTime":0},"revisionServiceTtlDays":{"value":90,"updatedTime":0}}
+2026-12-28 14:46:23: Synchronizer: Sync target is already setup - checking it...
+2026-12-28 14:46:23: Synchronizer: Sync target local info: {"version":3,"e2ee":{"value":false,"updatedTime":0},"activeMasterKeyId":{"value":"","updatedTime":0},"masterKeys":[],"noteLockKey":null,"ppk":{"value":null,"updatedTime":0},"appMinVersion":"3.7.0","revisionServiceEnabled":{"value":true,"updatedTime":0},"revisionServiceTtlDays":{"value":90,"updatedTime":0}}
+2026-12-28 14:46:23: Synchronizer: Sync: createRemote: remote does not exist, and local is new and has never been synced: Note: (Local 2c078b352eac4c3c8dabeb853140c29f)
+2026-12-28 14:46:24: Synchronizer: Sync: createRemote: remote does not exist, and local is new and has never been synced: Note: (Local 77f76a8fe2fb4c41988e8a7754e91fd6)
+2026-12-28 14:46:24: Synchronizer: Sync: createRemote: remote does not exist, and local is new and has never been synced: Note: (Local d80d35a498884671b69ac8e91867e54e)
+2026-12-28 14:46:25: Synchronizer: Sync: createRemote: remote does not exist, and local is new and has never been synced: Note: (Local ff61681cb02840be871879897786a2ef)
+2026-12-28 14:46:26: Synchronizer: Sync: createRemote: remote does not exist, and local is new and has never been synced: Note: (Local 07b88fd1e0b544498134179ddd82f7e0)
+2026-12-28 14:46:26: Synchronizer: Sync: createRemote: remote does not exist, and local is new and has never been synced: Folder: (Local a87a7f075e204caab98fc01aced349bd)
+2026-12-28 14:46:27: Synchronizer: Sync: createRemote: remote does not exist, and local is new and has never been synced: Resource: (Local e35748a26d3441c78c7330187f79b723)
+2026-12-28 14:46:28: Synchronizer: Sync: createRemote: remote does not exist, and local is new and has never been synced: Resource: (Local 6d02af8725084c4c9df1d11557559c91)
+2026-12-28 14:46:29: Synchronizer: Sync: createRemote: remote does not exist, and local is new and has never been synced: Resource: (Local 870e856d863841138ef990bfc171cc68)
+2026-12-28 14:46:30: Synchronizer: BasicDelta: Report: {"timestamp":0,"older":0,"newer":30,"equal":0,"ignored":0}
+2026-12-28 14:46:30: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:46:30: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:30: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 785a018b00354be9b84241378ccb0239.md)
+2026-12-28 14:46:30: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:30: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 387a527f938443ba8a0c5e2576e9b0bf.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6812f2a0ee4b445bab3c6fd97474a716.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 74e751760dee412ea52ce8fe328e580f.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 47d7afa67ed2434d93282b356adea74d.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 89efdba0b72148778213f2e13eb4d8f5.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 88df1064e03c4435b1fd6d0ecbf32a55.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 850a2a476dd7461d9c42fc2bc2c8d295.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6245239951cb4215bb46d257fb9152df.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b868bbcadea844e99a1a1bb08e3ccf66.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 072f455647d145c29ae045b4080923bf.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a2daafde74814d919b5ef0434b134e24.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ce5f5a1647064c899b9be849405ec941.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote bfcc724b6e2c4bfa95c3e79d281ad4ce.md)
+2026-12-28 14:46:31: Performance: SearchEngine/syncTables: Start at 43.68s
+2026-12-28 14:46:31: SearchEngine: Updating FTS table...
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e76719fdaacf429e9f7de4a315b96379.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Updating items_normalized from {"updated_time":1798465554436,"id":"e35748a26d3441c78c7330187f79b723"}
+2026-12-28 14:46:31: SearchEngine: Updated FTS table in 77ms. Inserted: 15. Deleted: 0
+2026-12-28 14:46:31: Performance: SearchEngine/syncTables: End at 43.86s (took 178ms)
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f19dfe97d7464a7bbf63283b8870879b.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 188363f0366b4eda890024c0aea4b441.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 15a57a0d20e6474ea05c7a5d5a996202.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 245c13d2befd4ad897bb22d1b4054c0d.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:31: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a152dec8271142f795298ad9ff0ed0e8.md)
+2026-12-28 14:46:31: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b4fce470c31e4882a576e7ba7a97721d.md)
+2026-12-28 14:46:33: DeleteAction: emptyTrash/notes: titles: ["1. Welcome to Joplin!","5. Joplin Privacy Policy","4. Tips","3. Synchronising your notes","2. Importing and exporting notes"]; Item IDs: ["2c078b352eac4c3c8dabeb853140c29f","77f76a8fe2fb4c41988e8a7754e91fd6","d80d35a498884671b69ac8e91867e54e","ff61681cb02840be871879897786a2ef","07b88fd1e0b544498134179ddd82f7e0"]
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7a5fe62e37a04c4f83e7f85f5400e264.md)
+2026-12-28 14:46:33: DeleteAction: emptyTrash/folders: folder titles: ["Welcome!"]; Item IDs: ["a87a7f075e204caab98fc01aced349bd"]
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ea66180a73d14bf8a17e112dc51aab1d.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2478768f6e96456db500dfd93281bc2e.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 30df6e635c0b42659ab1f81fd6d5f68c.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 28d1dee510ef492aa8317ef441553e15.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 81fb66577a64490aadf7da2a99a853a0.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 266e2abdaad841a8b829df02aaf6c420.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4f33983ff01448048fa639236bee1028.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 041e523836a2419289e038236047cacd.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3112c1e63d3f491998fc869ad4abd29e.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0cc91eb4c0d448019d398977eadcfa46.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7f674bf9a25b464fbd508bbee06a284b.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1cd1b746d2de4fd1948a30843a53e330.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3e91137fe1f7416ca398b23ae6c648be.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a7489ca46fba48e686020bb2f1f6c21e.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1a2855911f3b44058a1b7ef8bd5b84ee.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b8d022c7a8ee4b49a20f81f35cfe5519.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a5262387838b43b49aaeb585208a7041.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:33: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c5569ad0cc0f4f2cb059935bcf872963.md)
+2026-12-28 14:46:33: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:34: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 42af5fb917264ee09efbbeff11468fb9.md)
+2026-12-28 14:46:34: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:34: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 42db9ea960b74327b232d2968bf8245c.md)
+2026-12-28 14:46:34: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:34: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 746036531c264abfa6434b2fcf4da01a.md)
+2026-12-28 14:46:34: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:34: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e6d056223676412998da95c5e8ef988a.md)
+2026-12-28 14:46:34: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:34: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 03b0b5d4ff6e4f75b89625b458091716.md)
+2026-12-28 14:46:34: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:34: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c684143e08e24b708becd6468b436ffa.md)
+2026-12-28 14:46:34: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:34: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 113a3b2a36dd4041a02d7c3c13f4a6b6.md)
+2026-12-28 14:46:34: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:34: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8422ab68778d4ee0892642d64a9adb12.md)
+2026-12-28 14:46:34: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:34: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 007fcc8144f540ada4f1c08fa6a522fc.md)
+2026-12-28 14:46:34: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:34: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c4723f8f9d7e4b34978e575f0d356912.md)
+2026-12-28 14:46:34: Synchronizer: BasicDelta: Report: {"timestamp":1781803602000,"older":48,"newer":24,"equal":2,"ignored":0}
+2026-12-28 14:46:34: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:46:34: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c88c714b9ffa48ec9f6a4be6ad1028a7.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 74ea9ef206bb494b960b05838a54f71b.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a07ae4d4d3bc488c94b4d743b35d1b45.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8228e2b225cf4b48bb350533ee98efa4.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f126351222734466ad7cd8caaa996788.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9c2704224c83432ca30c24cf432d1e9e.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote aeb1412830754ad69228511c87c19890.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2ceebf59f5a044eba0cdd1c788e1aaf2.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5860aefcb34c42a19f3104a887ff7eab.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6275c91678b4442aa062e50e579d99c1.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1bdc14fdd8594918b006f8097c71a634.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f55e0b8737104ca5a5cf941449eba0e9.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 47bfb092c28447a8a272c1555a5ca7e4.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a953df970b7f4553acff7714dfd475a8.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5720765a10d6425c80f89334aaf0363d.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 61d660bff6e74b57a792123444756d2d.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2ae775e7f78a43a0b337f6ce9111eb76.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c3049e2af1ad486f8e45e1d9fac11cb9.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2987bb0846a543b195c4a680bd165a6f.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:35: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 766fb312660e4eebaa05a560a4d0ba03.md)
+2026-12-28 14:46:35: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c003a6280dfb49beb3557c07ce53015d.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote db684652f22c4694b29e3aec200a5ec4.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 225005b8737c4b04915943d1656762e1.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote dd5dc7616e244ed29406784941f799a4.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3aedbd6257fc478384d7846c08256ad3.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 844b18ceee874f0ea054ce680d9ffa91.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6bebf21e420c4e59b84b70d3efe316ae.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6bfea37bec3f49cbb84335dae4daf7b3.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b550956f5f6d4c2fbf7f4092cbd859c6.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 82e244e65e384d778f72f1b00941508a.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c69fcd2ff6c94ea3951912502e08933d.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8fc09572386f449fa8ee11fe440ecd8e.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b83eae733fcf43e1aab2d34d0f090032.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 743a1e8176d84cf5bf4c8086342a6bf5.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e41458e1316d4e3bae9a8a7dccd04305.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5b390bac4586441da978dfe4d4bbd6de.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d1b6c6d4efdc4581b2c3bf5e7c1e58b7.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 33617313490d415daf738ea50efc1ae1.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4b84dbf0672e4cd399660f499d7a9700.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 991ef04e5dab470ca1d1591411500531.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote bffda831a3ec44c2952c5968829b1fbf.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3a14a0e174d34f5a99e1997ee3d05fb4.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9091c96dcd074d81b7acc7e197e8d0be.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7e6911fdd39f4206b216f316ab781f0a.md)
+2026-12-28 14:46:36: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:36: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f524c72d3da2477e835a5bafcfba862a.md)
+2026-12-28 14:46:37: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:37: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2974de9c0a5c413583cc3902ed031a9f.md)
+2026-12-28 14:46:37: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:37: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3fef13af6c894eb8b8902fdcb24f17e6.md)
+2026-12-28 14:46:37: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:37: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5305e7b3133e418dbb20066eb2b37c7f.md)
+2026-12-28 14:46:37: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:37: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5e6d0587bbad41e19557254ed0781d72.md)
+2026-12-28 14:46:37: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:37: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ce9a0f6914ee4003850fcb8092372142.md)
+2026-12-28 14:46:37: Synchronizer: BasicDelta: Report: {"timestamp":1781803626000,"older":97,"newer":25,"equal":3,"ignored":0}
+2026-12-28 14:46:37: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:46:37: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:37: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 49fd6f7236b543ebab388653d431cb40.md)
+2026-12-28 14:46:37: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:37: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote bcffe73be9a1488299d6f5f9cca82464.md)
+2026-12-28 14:46:37: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:37: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ab37bcdc8f8a4880a576c31e7b2da914.md)
+2026-12-28 14:46:37: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:37: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d06090c128464377b1c85cca5f081877.md)
+2026-12-28 14:46:37: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:37: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4186c43e3b5c4049b4289538a94ddfc3.md)
+2026-12-28 14:46:37: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 61bc9c686e7e4c7da4ba05ffebc5d01f.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2d74a97f610f48c38fd3a391547805f2.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5a93f03a0ed741e0a037ccfe0efa313e.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote cb663a4f4f0c46a09d65364532b0da43.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7c2dde73078d4b79ae3bd0bca8931025.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f2d97e931e2c46e8ae120a92f6472486.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 934ddb9e4f2148c497a6a55afb6c2bbd.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f57cc498243641d7a93f28b4b06ddeb0.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote aea447fc4eac4c26ae9cf7d8bd453b7f.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e25d7f13d5f642359959ac977d6a31a4.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 19a215870d5747078bad3f5119a61526.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 92cf7b9e59a042fca2c9f904c88efaf5.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4dd2fdb317fc469a8f6f1faa6fde9c22.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5c1c15f7f4d948179c27d12074b2c348.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:38: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0fb5f8dea1514ce8b9aa7fd5984f5d1c.md)
+2026-12-28 14:46:38: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote bf79d70d4b0e481590409c69cde38663.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4514bd3b2bd34b1391e726c39d087493.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 61946369f2394baba834c37a68a9e675.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7014d6127349463f986aa0626a7c2f67.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 72ea2863dd574e6f9902bda31fb3c205.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3b3fa3758f7e435e95eddb806a213eef.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8e3aea58865a4c269d26b939eda566f2.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 11e27af28dc5459f8bb7ea896ed14556.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c6286fd202454a8484da95dbd690cc19.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 92574bdd7ecd415f83c63e8a0b5bb916.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9b8509d194494fb2812001f05e9f8308.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 38677da18fe3402bac5428c8de820fa9.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 81b6cd5d221d4839a9a8ac5bbb08634a.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 377140dc72a142e2afe99d7ba58ae8df.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 96585e69e7e5437da9ebc44b5d57686d.md)
+2026-12-28 14:46:39: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:39: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3186701b311945abb44fc26a9363cac6.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8a15e1a1c2bb4ac4a626ea0f7c66377f.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 09bf2ead57e144739fd2401befb3f1a2.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d53b480aa50d49db963c79e43fae53e9.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote dfd517a979274e61b9031b6481a20812.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 695c743469ba4a6fa7c8e019742fbd6a.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 87b16472b80b41af8859ceac9ef15d41.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9ef07c04fe3b4831ab10e9f32463b6eb.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8d66725d345e4e04877c775f302a3203.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote edf6f1221fa545f4a0704a874ef3bfbe.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8dbd03c25d3c4ab993156847f194b1f0.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b8228f3ecb0e41738a13bfd06f37e531.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c0925668b0384c2c80e346e776729595.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d8ac5a3ea8e145edb3721ff268f7ad9b.md)
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:40: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 059af7b631184d14b8b8aaa759d108c0.md)
+2026-12-28 14:46:40: Synchronizer: BasicDelta: Report: {"timestamp":1781803651000,"older":149,"newer":31,"equal":1,"ignored":0}
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:46:40: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 619daaac413a4e2a96ca20b382fef8ab.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1fb7fac75261480a9818537751efe080.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d6c1c39b92d6446697d6a8ff504e4bae.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1c3806411ec341868499977d0db9984f.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4c5d55c1e35b40c290cb5d62945c53a4.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1cc8faad51ba488a9ae74d7b07ae42e4.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4cc2bdb1634c4a0b9de6b0692da9f5d3.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9ee08ee0e28e41cc9300c034af6455e1.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 35d60719c4dc4f3cad01e9c9c50f1741.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 84da3bc8f058410bbd37f890b6b7635a.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3b6c368d15ff4e4ebaa774d782ca93e1.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 71856f38a2b94c8a956e35f6c41700b2.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 212d90b7a5424a0a9ae26eaa00c48743.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d98a8b8e9ab24265aa4f0773e031f473.md)
+2026-12-28 14:46:41: Performance: SearchEngine/syncTables: Start at 53.94s
+2026-12-28 14:46:41: SearchEngine: Updating FTS table...
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 809f6ae998db49caa9e11315dfed1666.md)
+2026-12-28 14:46:41: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:41: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9a7f6d2ceec849eaa9f08527c0db413c.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3f6e6ecda791429e883b92e3be9a48d9.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote cbd03dfa30d0459f8d7d11f55c403053.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 19d3a9f8f5c74bc8b9e0e11e5440c7a4.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2b6362c0d2864561906b3916744af635.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e6938b40bc2e45fe879988c88a301451.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f97b88ee58f14a4c970d0fab96e76c9f.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 35d67d26c5bd4bc0bf3a279a8f7cb087.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 317cc666178046c3b0072c4bc69e6f69.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4ac0fba2f13e45d6b6837b32ced87b4a.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 80d99e1279b74c87a471cc93e128169e.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote fd75ed3a30214f76bfdb78100548785b.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f42e8e2e7ec249fa98dd4c5159817dc3.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 15b17791821b4eb6a5beab654d9e3f28.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 405bcb8b2cce4bbfbf17987928f0b505.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 127da35836784c139bfcf882e91d37ba.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 953c13a9644841cf95c2fa035968d040.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Updating items_normalized from {"updated_time":1798465554436,"id":"e35748a26d3441c78c7330187f79b723"}
+2026-12-28 14:46:42: SearchEngine: Updated FTS table in 677ms. Inserted: 159. Deleted: 5
+2026-12-28 14:46:42: Performance: SearchEngine/syncTables: End at 54.72s (took [ 0.78s ])
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote cf2cdb4f0040445e940336296a7d32f5.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5694ab1a79bc4564bb6615ac6ab18cbd.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a9b1c3ce02c04810b0dcc27dfdf240bc.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e642b28cb58e45cf8879c5155c4e8f26.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 92a7162ccc124114864e8c00fe855de7.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b453b2214bc740108decf87a19e996ee.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c5550a55b82c42de86282e150553f428.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2f78044a3e47453ab86a6f5153a2641f.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 032858a6349f47f4b210fbfb84fc88c0.md)
+2026-12-28 14:46:42: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:42: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c1f8d77febee462aa9b9a09521a789d1.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c7f707cb2b6d453f8da002d60ebe4a03.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 71931abf4d6d4003b4311e4db71a8558.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote cce58a257b414ee49fb05849aca9f2c1.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 77fdfc38382a47fcbd3e3ee665e2ae1a.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote fd9cc919ab344c0aa920bcc8cfb83e5a.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b9c5e54bd4bc4ae5a800275e910f53d3.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ea763eb73c6c465d98b15fb15b5aba19.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b971e22f30664af48ed117ed3789537a.md)
+2026-12-28 14:46:43: Synchronizer: BasicDelta: Report: {"timestamp":1781887888000,"older":199,"newer":50,"equal":1,"ignored":0}
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 971ee5a3cc1b48e7b0386ef1076bf4fe.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8d22f19e2df941e0ab9bbd7401cfe2f0.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 75fdb3c9cb9a4d278d67994d766b5852.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 683a35f708f34aa89bc03ea806ae56d4.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:43: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3eda4bcf8b4c4972804add81110762c3.md)
+2026-12-28 14:46:43: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c034f5e4246d488eb6b9af01baf69b2f.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 83d092581f494ef9a60d582f2fa3e77a.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 53e0bd7365ac42559bebd1d0f79ac898.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0f4f9f1fc4634d3180bbe1af49a16def.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c192e72f3cee4be89cec6a337ff4a826.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote dca0c3564f7042b8b9155d00bf2cda39.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 46329e0c0e194177b8124e8c0716149c.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 43f3957f78144c06a7605d85152fd8b0.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4a5fc8781ee94d1396f648e6e4051186.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c1394ebdfe0f4e649c3e8858c9b33b2c.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:44: OcrService: Found 0 resources to process...
+2026-12-28 14:46:44: ResourceFetcher: Auto-added resources: 1
+2026-12-28 14:46:44: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d6ecf1cf20b3477094355161a32289f1.md)
+2026-12-28 14:46:44: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:44: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:46:44: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 65d347fb89ab4335b6fee9049735c561.md)
+2026-12-28 14:46:44: ResourceFetcher: Auto-added resources: 1
+2026-12-28 14:46:44: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 932dd225b10a41afa3421993eff0505b.md)
+2026-12-28 14:46:44: ResourceFetcher: Auto-added resources: 2
+2026-12-28 14:46:44: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7593d0adbc054daa9846f33c015272d5.md)
+2026-12-28 14:46:44: ResourceFetcher: Auto-added resources: 3
+2026-12-28 14:46:44: OcrService: 0 resources have been processed.
+2026-12-28 14:46:44: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 28b1faa5a0344a6495d223f8589c71ba.md)
+2026-12-28 14:46:44: ResourceFetcher: Auto-added resources: 4
+2026-12-28 14:46:44: OcrService: Found 0 resources to process...
+2026-12-28 14:46:44: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:44: ResourceFetcher: Auto-added resources: 5
+2026-12-28 14:46:44: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6dcbfdcd12d540d2ae9c1effd3b2c1bd.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9920d9ae847f4436917d06f0cedfdc63.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b06cb364c3994fea81642c6eaf8a5d9a.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote dacaaf7c22734897a1c69ca248fa6a6d.md)
+2026-12-28 14:46:44: OcrService: 0 resources have been processed.
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 64a46430a5994ce89bdfde93b15c3c8f.md)
+2026-12-28 14:46:44: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:44: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:44: OcrService: Found 0 resources to process...
+2026-12-28 14:46:44: ResourceFetcher: Auto-added resources: 4
+2026-12-28 14:46:44: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 26a5dda381444805b1a24d2e32fe9b77.md)
+2026-12-28 14:46:45: OcrService: 0 resources have been processed.
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 257f7b2e5ce44025b5fe511c008c316d.md)
+2026-12-28 14:46:45: OcrService: Found 0 resources to process...
+2026-12-28 14:46:45: ResourceFetcher: Auto-added resources: 4
+2026-12-28 14:46:45: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote cc53a20bd2a44a9b829b4279bb52c57d.md)
+2026-12-28 14:46:45: ResourceFetcher: Auto-added resources: 5
+2026-12-28 14:46:45: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1ef5e57757e3406d8cc28ab98af1d53f.md)
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7b211aad75514162aabe0709e5b338d7.md)
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: OcrService: 0 resources have been processed.
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1ca499e4a3584cbd9bbbd91895d261c1.md)
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6d013b440629466d95c32f3647682f9b.md)
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c2eb574d20cf484e811b184816d0f471.md)
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9458cb22574142c683b2f8e814582f9b.md)
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a749e440339544d4a8cdc4dff16abfda.md)
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2adbb163dd6d4826859b4a5927c0306e.md)
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d5f8c36532b742b8ab9d44c190627b51.md)
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4d54c846e1014afaae015b344181ba1d.md)
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e711fcd2fb074b589b90afca832b9bac.md)
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:45: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a23f298358864d26978ff6bf957d5c9d.md)
+2026-12-28 14:46:45: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:46: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c2ca6b6eba8341c485f884bf7a52d543.md)
+2026-12-28 14:46:46: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:46: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0ba92451451b4cef8e474195a129b8ea.md)
+2026-12-28 14:46:46: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:46: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5ac8d034aac347739b634bd2c8843024.md)
+2026-12-28 14:46:46: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:46: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5fcb0acf0d4b4b1a848ac239f6549881.md)
+2026-12-28 14:46:46: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:46: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:46: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e119fd0f85654e2db57aa773907a17ca.md)
+2026-12-28 14:46:46: OcrService: Found 0 resources to process...
+2026-12-28 14:46:46: ResourceFetcher: Auto-added resources: 3
+2026-12-28 14:46:46: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:46: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:46: OcrService: 0 resources have been processed.
+2026-12-28 14:46:46: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 66870e4c24d046e09ab85fe845049068.md)
+2026-12-28 14:46:46: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:46: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 78ccc4bf2eca4d08b8813dd173ab02db.md)
+2026-12-28 14:46:46: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:46: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b781bc877d0241a2940e93145c8fa3b7.md)
+2026-12-28 14:46:46: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:46: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 41d7885f4eef45ac9a89c427ccc96f96.md)
+2026-12-28 14:46:46: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:46: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 630447cabcab457eb4113720b27db420.md)
+2026-12-28 14:46:46: Synchronizer: BasicDelta: Report: {"timestamp":1791797679000,"older":249,"newer":45,"equal":1,"ignored":0}
+2026-12-28 14:46:46: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:47: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:46:47: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:47: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:47: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:46:47: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e88a70c0b9654fdca87a4109e5bfd4b1.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9528347d8da44f98af9dbbcaf14466ab.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 11acb5f7473d41bf8e6ec5ae3066a17d.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f260a3590db94ddaa124fc3e5d1654ca.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ddc6c69d18ab4b73ad1f11b827b052e1.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:47: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:46:47: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 403baa76439b477ebf32100cbb7ea888.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9eaf4fd2592545889f4b42b519c738ea.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote fcbf3ce089b54aa588906e884ef7fe64.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1b682b16864a4c459b6f7a95d8a98ae1.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a2f2ea23cf2349db8fa907e7426e888e.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 627b79bf7ef346e8a447b9d1d431b507.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0321d724c9744d22ac410da693d51291.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d6827b74f83a4a2184db8432b46ba85f.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 91bd075d614e442181b86279d7af83be.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:47: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a2a5e1dff3224467b6ff31c11223b23a.md)
+2026-12-28 14:46:47: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 510c434f9d2c41e6862f47dc2d11555f.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0b34a3554bcc4e6290302a1944e93265.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2d742869d8034ab1a2f05caa6e099634.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b31c13743d674c51a726f64dcf1c74d1.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3192802e8c5442f7a2400bc1de19c552.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 64aa21a3596f4ade8c7247897d3e0865.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote fc1e7f39ec9c44c7bfc3fbffd757598a.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 55f82119047c4df4af60bb0bdf704a7a.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b311bdfb739a4334b644f9d2b12e8e06.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a3041c34708349e09de73765e651eb22.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9fd07b59a7dc4334a29a4acecdb58501.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote baa1db4676254e1194cc6a08f5846b5c.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote dc91f6d5a5b8467085bcd4a725078b32.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 37767d41e2cf4fda83023fa11bcc9763.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c02138f221d34e4da178dbba0f65c1af.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6343b012d49c4bf5b49abc3c9d543093.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote aa4efbe9d4cd4a33bbdcae32e3cbba3d.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4d339c2ba8ad4759ac96d2060d9d5260.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e34686c0c3b74edcb73460ab5923a9b6.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a2daa333fb3d40908b0f43cdf5507ae5.md)
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:48: OcrService: Found 0 resources to process...
+2026-12-28 14:46:48: ResourceFetcher: Auto-added resources: 1
+2026-12-28 14:46:48: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a6b9529882be4754b6726ce234850392.md)
+2026-12-28 14:46:48: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:48: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:46:48: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 036ab4e0c8f54f1aa551835bf2ca5799.md)
+2026-12-28 14:46:48: ResourceFetcher: Auto-added resources: 1
+2026-12-28 14:46:48: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:48: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:48: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 13a38747669d4897b8dd8a74b296184a.md)
+2026-12-28 14:46:48: ResourceFetcher: Auto-added resources: 2
+2026-12-28 14:46:48: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:48: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:49: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 66f84002ea4e4dc6b35c7c504eb44f4d.md)
+2026-12-28 14:46:49: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:49: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 34341b2a9ea54b50ad72689cffd5a8da.md)
+2026-12-28 14:46:49: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:49: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f11d751ec5904d85923a5bbc64a95ce4.md)
+2026-12-28 14:46:49: OcrService: 0 resources have been processed.
+2026-12-28 14:46:49: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:49: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:49: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:46:49: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:49: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4937f1787c334445a998cdc0a3e65ba5.md)
+2026-12-28 14:46:49: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:49: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 44e34767b4944f7eb2c5e15371000670.md)
+2026-12-28 14:46:49: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:49: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6c09c10e73f04ee9a9f3a4a9ddde0c48.md)
+2026-12-28 14:46:49: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:49: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9a32834f890f41e9b427d1217e3d5087.md)
+2026-12-28 14:46:49: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:49: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f7b25fa722674a74aa6df47d73e650fa.md)
+2026-12-28 14:46:49: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:49: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ffbd23cdf7f744c1a9de6fe2940d2604.md)
+2026-12-28 14:46:49: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:49: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f35b93f89da5445790896c29e8345f7e.md)
+2026-12-28 14:46:49: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:49: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4d158ddd102b409bb41129805488bf91.md)
+2026-12-28 14:46:49: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:49: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:49: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:46:49: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:49: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:49: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:46:49: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:49: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7f36e771d3fd4271b2e3045cb5ab0d67.md)
+2026-12-28 14:46:49: Synchronizer: BasicDelta: Report: {"timestamp":1794673630000,"older":299,"newer":34,"equal":1,"ignored":0}
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9cc9b83d910a4280a14b7a9681e9be9c.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7ca9ca60264049b4929599d59d5b90d8.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4d59ae9be8514929ab5eac9ac9de0d6b.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8305343c635f4614b6fcc570749a52c6.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 380514e1f1ff4b09b6ad7faecd8f7419.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote cc235635bf744f2ca9c35dcf5f7df7e7.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c81eb744928046c8b498f65d1ccb5e4d.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8ad37ba87ef24bb2b8a8fb38165e74fc.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote dabdb6ee537840aa8f01213163200520.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2723d72ad64e4133934cc82e99ad22c2.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 48d78ffe4bfb47ce8b9c79ba0cab2912.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 31083e970d904f7ea8816737a26320f8.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ddf46a92039e4dbca82638b331743488.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b957d12367a94414817afcff3e0e342b.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:50: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b767ebb4104846df8c9c9ef64e74624b.md)
+2026-12-28 14:46:50: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d46a8edd9cd245709fb5e228d68861ec.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c744ddf2919a488ca3252bf4c675e2e7.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1d5db1ec1a2e4e9eb01310261cb30002.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 53d07b7edcff458e8786c96496d82ddd.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3947a8f54b1c4ed6bc1048c63681a236.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 901802f1e217492cab20e4f16068f7d3.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 92cb70d13b4647f4afb6730ea28112ae.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ad65e74850ec4a468ac7625a7e04a125.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 903f4f0aa4bc46008df3d2aea3117ca5.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 14a3c0862b894c47a48af8bd998e2c43.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c0cbf706d57b49968a3d01935ec1574f.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2e25f9946887482b83e6528394192d06.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9905034b8819447caf61620933e218bb.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote de5dd706a0a14026b50f389d2e814889.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 933f572da2de437cb47567c325e8c1af.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4b737e027a344dfa9b0ce8805ad42201.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0bc1eb71a2b8433fae28315455fbfaf1.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ddbd4c9548cb4a7d972fb76eb5ef008b.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 193a9613558243579014ad4666807f2c.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 13f603fc721a4848a0be8ab87d597a7b.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 06d2835a275e4c9dba3d91a2c847724e.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c2fd41227e684099996b406be5f7850e.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0ff1d912b3c64a1ebc1ab95c7706a740.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 16d5673e424d4412af82d59ced2b7e7b.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0390c20db1ad4025be1e466b535a1eb5.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6b2a912f72a64f2592ff492fbf20d41d.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 915eaab7c8d64b9d90d4ab433789a2d3.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 84d8ce2c38e84c10b4ab0c450a8c468a.md)
+2026-12-28 14:46:51: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:51: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c0ed84d74ca848b39992c5367020e848.md)
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:52: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote bdea13aee461447083f044ef231dcc49.md)
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:52: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d90ae2d4a3f042ddb7640d3e9cc6f48f.md)
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:52: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 22b5c8424a504ed49180f48d8ce6dc69.md)
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:52: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 48bea4cd3ecc42ee89cd7e46928e2247.md)
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:52: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 74dba0c4450144e2b57659b0ee3a0aa1.md)
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:52: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a5600bb897ab438d8c41c2d0cdce42fb.md)
+2026-12-28 14:46:52: Synchronizer: BasicDelta: Report: {"timestamp":1794775192000,"older":348,"newer":36,"equal":2,"ignored":0}
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:52: Performance: SearchEngine/syncTables: Start at 64.77s
+2026-12-28 14:46:52: SearchEngine: Updating FTS table...
+2026-12-28 14:46:52: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c8c5f802c0db492494c670f7d99f0d7c.md)
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:52: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 42fabcb2658d43b1955c7d9d2a6f205e.md)
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:52: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 86ae40c96dba4d008f28bb60398d2977.md)
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:52: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1b53b4e7670e4975928ce583c61beef3.md)
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:52: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3b9498160324421a932009371dceddb9.md)
+2026-12-28 14:46:52: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:52: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e4381acf86ed40529151084ec50e015f.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f9f4029706154092bd01f0542e0ed235.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3f3a07e0beb54420abca87d46aceb8c4.md)
+2026-12-28 14:46:53: Updating items_normalized from {"updated_time":1798465554436,"id":"e35748a26d3441c78c7330187f79b723"}
+2026-12-28 14:46:53: SearchEngine: Updated FTS table in 294ms. Inserted: 44. Deleted: 0
+2026-12-28 14:46:53: Performance: SearchEngine/syncTables: End at 65.17s (took 0.39s)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 994bdffd027646de8887aece492e4fd2.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c763c3837452444990813f0144ecea51.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 686c7454fd264a9a9bd416577d27abe1.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f6d18e4ae83f4dfbb8788fd41bfcc52e.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 005cb0fd2a4a4ff39a77454e19424d0e.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4a061fb5d6864268b9ea876a0dbb3893.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 737d4ffccc1047aa95a21f3f72f99004.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f6b580812e6a41f9acf5f9c645e0ebdd.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6028b1c77f9448daa3756ccf8209d4f7.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9f9a0225d2144edebbdd6fd8ce8f46c3.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote dff45592bb09456c82454aefe7447ab6.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 38b7a91c64fc41e99b6710f8e06c3850.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 62fe622f2d0b4de4b83d258f86e5ff1b.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7459160e5efd4e75bbbe5728cd13b3b1.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 78a401a0442d460e8da6cfbec4301f02.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 05b5164cb5c54f2289596c98f5ada771.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 545dff2f59a64d9dbab97558ee0b0b87.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0963a548e1e64405b1ac5f6732ff05c4.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9e88763f26c94d9a97f23bd68d937ea1.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5c6af304c19340a3be30d0aa661921a5.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 25c680f347e7421ba9abfaf5b723ce05.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:53: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6fc821fb281f4ffbabfaaf9cb3d98251.md)
+2026-12-28 14:46:53: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b8f4656f124d4ab68d1c2a5fc4b02dba.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 23c7251c22114864be371c30ba042b85.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f0b6a9b2325b451f9cff05d907ee5771.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6ecfcede97c344b99e07343417ac2bb4.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 36bd920cdfe547329ceb2a2d7ea9d4b9.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3f69157e09684a37a83280317882d94c.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3a6d69daf1ab454e9897621b48ded494.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d0a2946e995f49329237ea17dd06afc9.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote fb43c5ff1b8143459c8db5bd34ea2f61.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 57008efc9a4943ea8c1ea7c1844d50f5.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a7d16308aeaf40e4b5a210cb356e7823.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3c2a6a5a32cd430c9ca946a8d5cd4624.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2d4eda41e99d40078ffad76d7a719ccc.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7fd55a3ab1a749b5a0e7f2bb8ea5c0be.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 830e01ffecde4c22b3809a546e7c44bf.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote effc5d7d66434a1eaed4b3c5350f31c9.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 520a7be9e32e4e5ba93c530d0aff000e.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c5be2e1460b1481681a543a2391a4c30.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote cc253487e76149a59ad67a5b0d53d8a8.md)
+2026-12-28 14:46:54: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:54: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d6abf57b2b1641d09f9a9cac883694e4.md)
+2026-12-28 14:46:54: Synchronizer: BasicDelta: Report: {"timestamp":1795356674000,"older":399,"newer":34,"equal":1,"ignored":0}
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 367817832e844b7dafa6bfc8b9eb0b28.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6c89c22804854683854cbb89b5507eb8.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a1865e5b400144e681a45d92a89129d0.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 42926df76ab447ee810f2c70273a6e58.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b47f8be9add8419e80473b1b9c12e3b6.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 28ad6c64d1a54d8abb6e1f7744c34949.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c245a94d80654856a50ab9939cca6ee8.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6eb20895599d4e37a18e67c046063b6a.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6fe60ea4fa6d415ab2d26230e4f016a5.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ccb99afe485f4e42a8bd15c3e81d524d.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote af8b37f65c3a4393b39aa1eca06d17a9.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 09e1041b59cd4e8cb44633fc2990889a.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8e7af05285af4e589a53b91b2cede204.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d9b0b69bcc7f49e9b3968a3a04e12383.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:55: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5d88a309b8594f2abb45f0adf29504b9.md)
+2026-12-28 14:46:55: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 62e4cb67ee0d49b5bfb444229cbe0a8c.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1828fdee97df4f5f9d0f0e49ad503233.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a9eb0b70627348f084f1182da4d78d3a.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1165691980e74414b84cc5006084fcda.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b3e6ba095ee0451686a9b12e5b3d70de.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c1fbe86789be478a99828e0616e5e942.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 24d859da380f40fbad020c4e1331019b.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 595f8ad503c7464c907efcd1a4d174a4.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 232b0e17bb34457283d8834b61c7c274.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e5ccad17370c47b48f39b6b84a7aadd0.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 88ffe095ebc54193b9f25d3f68e86672.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8bc21a1dfdf8483ea96d3fc229db55b4.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a40ee32c5e2a4fffbb65371a6b40c3e5.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5881b18673d64785b48d101f7b342953.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:56: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote efe98e710d97447bab8561e2ec0b13bb.md)
+2026-12-28 14:46:56: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0c95108a71c846dda51ff7e5b5c4bed8.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a50e20970c1c4d9188be3ea214ffce6d.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 071603cbcd4242f68154e7f8984e7cd2.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9140580a8aa445f78e2bf812cca12204.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e435eb23653b4139ba50d70d2236c76a.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 31bfbc9986b943a3b5ef7c2e925540eb.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b656491531e248bab57562af1dee0d40.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7edf6eda643c494db97119c427eca791.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3b0fec450e654dff8ce53cb4a24b4ac3.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1c65be57e6b346eea804e6db35ec689a.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":"d80d35a498884671b69ac8e91867e54e","windowId":"default"}
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3f6202cc9c0f4d6d9d8335ff0938198a.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5910b420f5934c9d9039b4b868694867.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4e09f419060d426db696b13bd5aac86e.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5d9e3a8232a343a5b5618dc9ea1a935d.md)
+2026-12-28 14:46:57: OcrService: Found 0 resources to process...
+2026-12-28 14:46:57: ResourceFetcher: Auto-added resources: 1
+2026-12-28 14:46:57: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 16751e3d9c164b458cc1bd65a4e61432.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:57: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:46:57: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 29a68f1a483e4e9e9e9325c1c8cb8520.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 479ccf828f5b4fe7bf97bd6be86b5483.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9b1d6e59ccc74aa89514b510eaf936cf.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote dcca3b8cf44c4c5eb94afb3ad7a48473.md)
+2026-12-28 14:46:57: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:57: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 469e0479b3fd4e9c981cf9ffcebc2550.md)
+2026-12-28 14:46:57: OcrService: 0 resources have been processed.
+2026-12-28 14:46:57: Synchronizer: BasicDelta: Report: {"timestamp":1795787976000,"older":449,"newer":46,"equal":1,"ignored":0}
+2026-12-28 14:46:58: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:46:58: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:58: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3b79e00977c3465bb9526d437868c05f.md)
+2026-12-28 14:46:58: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:58: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 124570a525d140e18681185edcd72af3.md)
+2026-12-28 14:46:58: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:58: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3ba649d3fac0451db5cfe44902860be2.md)
+2026-12-28 14:46:58: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:46:58: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:46:58: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:46:58: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:58: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote aca1eaf162e443b5b6252e62ecc5dc89.md)
+2026-12-28 14:46:58: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:58: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote efe34ab1279d4ea49bd0c7a7a5f25ac4.md)
+2026-12-28 14:46:58: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:58: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 35464cd30cc4454bb9cab57889cce397.md)
+2026-12-28 14:46:58: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:58: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8453985091394bf09e11b0cc76a09f6c.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote cf6d05a231b247799bbc2a9e319c9091.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c84d4d8ba3644b7a823ba66a05e6a449.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b589a98833444e6b871969ad22fd9595.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c68727f8f1614e45b16ad88fb50c3e79.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 343d19ef750141ba9ea699a71d0b5238.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7a9087f8cf504bebac1a738e883332cb.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 62ca3cb8fab44df882310b7e582b02d8.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote fdfde84de40e4041adfb4f52aa557712.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1f69b49352c5435395495ebc44354237.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7292dd74c3a24acea67045a98cb27624.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 656c3d57454e4794851a4c42f0ba8e30.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6fe141b26585446580b4ce6fecc689c6.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3783bbc0b5b2433284d77e8493968592.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 13bb41b8ea0f4f1680977be43b1dbb4c.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 982d472641394672b73e562faa41152a.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9433054cd5b040cd96bebd48bd95ae39.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6fe86d7e08da41359a1e19a910294288.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:46:59: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d2a2845c00f648e18f47cdb3756bc970.md)
+2026-12-28 14:46:59: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 554d9c639c6f42989593c422da23ffba.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote dec1485ead2f499197b977e86f87cd0b.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 165a3e98f5224651b92f1dfbaeeea1c8.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d5e9c90724444efbae408f78416f70bd.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6ed5464f8b344df9a8317cb3d6dfbc8d.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e1f90293728b487f8bc7e5a26b1a0f1f.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 135ce995333b4893ae50071a4b423dfd.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e6c4573e3505431594c1828da028c11a.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7ae9b6c27fce4c2584d6e63934eb62f4.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 585f8d71177f4d0cb8751139d0bf4866.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 11c4e31a8ed04e4587443943c8870e05.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 863c5e72841d402bb69b47d39d454d24.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9c03929f28ef4a07a40c8c49be44454f.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote fc440c0646bb442ebf4e61b0022ab1a6.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a3436da5a5334dc7b866c66dcc6f2e81.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d2ece1d273cf4d02b890606ece7bc56a.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d4345e7b28ad475d9d49f7751fe4b622.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 38dba5e47b794ce59e587083857dad93.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote aa6f1bb8e3964be68920758e19ec4eaf.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote bcb39f567ea04738b3810069dec0389b.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 77f5bc6ee66443a6b99b51da14cfe315.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 10752565e9264d1a904eaed3a7bc345c.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9d95615844c84df0ab102bebc6412e17.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 525c0273824e4bfa988ef0dc139fdc58.md)
+2026-12-28 14:47:00: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:00: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1dc13ac533ca41468623235283b0ba50.md)
+2026-12-28 14:47:00: Synchronizer: BasicDelta: Report: {"timestamp":1796816360000,"older":499,"newer":47,"equal":1,"ignored":0}
+2026-12-28 14:47:01: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:47:01: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:01: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 81ccdeeeca6a4f909fa6b4e3af246113.md)
+2026-12-28 14:47:01: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:01: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9e07bdcaf11244d8a052417a010628e4.md)
+2026-12-28 14:47:01: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:01: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 04e3c47aec244fd19d87a80dff373df6.md)
+2026-12-28 14:47:01: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:01: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 32fdf78398d84c3e9b235ffb9cef3b0c.md)
+2026-12-28 14:47:01: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:01: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c2b298bec2c54d08a3fc6a5cb558c6fd.md)
+2026-12-28 14:47:01: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:01: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 754f68097cd7406098d6bfc3f8d38c51.md)
+2026-12-28 14:47:01: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:01: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7d7a1fdcffc840f088fe07c1f453dc00.md)
+2026-12-28 14:47:01: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:01: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3fd36689ec5e4c9cafb32abaddcd47dc.md)
+2026-12-28 14:47:01: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:01: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 7ed20d5974a040e3b6aad316dedbbbae.md)
+2026-12-28 14:47:01: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:01: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 06339451a57b4be290c6a23309315917.md)
+2026-12-28 14:47:01: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9ca2685303af41f4bc7a1e72567e2271.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e4069a7c698941a68233cdeaa1d9501d.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote fd7491a6de174f60928236d2eed4fad6.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a529eee7f7514a0b96e43bd39fedcbec.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 591fc42c149041318e175bff4f51dafd.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote bec3ac3bdf9347c2894fdfbade5396fb.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3bf7ab5543a648008b906a494107152e.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote bde40b518ac4421eb94b9c9ac50a08b0.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote fa4769bc46594977ae63a0c2dbe89a7a.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote daf53719bfd348fe87a5d9136d7e8d57.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote dae1e5b7c40945d7bbf6b975723c46c1.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6e856565f8214942ad62d152bd4ab4b3.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e9d8e7acfd294864a45705abd48350b9.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b61e335c6e40483f8c719ed5d9faae71.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a23f46a1915840fbb2da776a626b4c57.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 81e9cc38de5a4a998efc9cc69fbccbfc.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4d9d6ae3824b433a9bb4c0958c601ad4.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 641b53c2315c473096949f0507859f40.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:02: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8694ed8c4cdc46dd9e76926bd221434c.md)
+2026-12-28 14:47:02: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote bba0767095004286a4d23297c12e3a57.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 71926cbc0aab470287486c485bb80574.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5061786ed34246e8a95c08eea66c1937.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 68713fa244024fd2be2e13b6494eff56.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 715e9bbf735e4bdcb9b0387f5e17fa81.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 44ea7ef0126041f8a0e4ed08f4c22ac4.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote dc0047cb2064433f97b971972abb40ef.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 83885bfa58c5447fbabfd99c75a789ad.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5e693e1bc5bd47119e88e58409d7bf06.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d0c28103660f499692903deb4646e1ca.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3c4b7f433a48403ca271b8f4fce2ae73.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f3665f1a97094b2fa1f71638f4047677.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5e9a008c173a43a487b6d8719fac2893.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 8731ebcb59ec4e28be660cb04f1e5af4.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote be3aeba32d264a05b02c91e7122f32fb.md)
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:47:03: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote fe3ab7d23aae40f69fa56abc4c50d607.md)
+2026-12-28 14:47:03: OcrService: Found 0 resources to process...
+2026-12-28 14:47:03: ResourceFetcher: Auto-added resources: 1
+2026-12-28 14:47:03: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:47:03: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:03: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:47:03: ResourceFetcher: Auto-added resources: 2
+2026-12-28 14:47:03: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:47:03: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:47:03: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:47:03: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:47:04: OcrService: 0 resources have been processed.
+2026-12-28 14:47:04: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 3ba9ab27452946aa8b451343fea6ec51.md)
+2026-12-28 14:47:04: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:04: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:47:04: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 48a8e2a27a6e49eab1f537f5565177fa.md)
+2026-12-28 14:47:04: OcrService: Found 0 resources to process...
+2026-12-28 14:47:04: ResourceFetcher: Auto-added resources: 1
+2026-12-28 14:47:04: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:47:04: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:04: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 50884be2cfca4b7b868bd6bd6175dd15.md)
+2026-12-28 14:47:04: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:04: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 9cb4e9f99e67437981e8d98f8e18c751.md)
+2026-12-28 14:47:04: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:04: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 561122b5eeff442f94a4bd6658a6610b.md)
+2026-12-28 14:47:04: Synchronizer: BasicDelta: Report: {"timestamp":1797538779000,"older":549,"newer":43,"equal":1,"ignored":0}
+2026-12-28 14:47:04: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:47:04: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:47:04: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:47:04: OcrService: 0 resources have been processed.
+2026-12-28 14:47:04: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:47:04: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:04: Performance: SearchEngine/syncTables: Start at 76.68s
+2026-12-28 14:47:04: SearchEngine: Updating FTS table...
+2026-12-28 14:47:04: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:47:04: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:47:04: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:47:04: Updating items_normalized from {"updated_time":1798465554436,"id":"e35748a26d3441c78c7330187f79b723"}
+2026-12-28 14:47:04: SearchEngine: Updated FTS table in 107ms. Inserted: 12. Deleted: 0
+2026-12-28 14:47:04: Performance: SearchEngine/syncTables: End at 76.89s (took 208ms)
+2026-12-28 14:47:04: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-28 14:47:04: ResourceFetcher: Auto-added resources: 0
+2026-12-28 14:47:04: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:47:04: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0d347cdcf42f4b149fabf071a98eb0bc.md)
+2026-12-28 14:47:04: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:04: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d09b85cd15874368bda7bede8fb98d29.md)
+2026-12-28 14:47:04: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:04: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 211e9212bd8a47daa238781381c56bf8.md)
+2026-12-28 14:47:04: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:04: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e50e6eda291f491ea036e55ed8b74822.md)
+2026-12-28 14:47:04: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:04: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c9aba87c29fc43c7bd83e00144a06224.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1561d8d7d1ec47e7927b0db4f30dc64a.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4862cddd75f244e3ad37439ee2198399.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 09903ede7dd9421697cb1a7a290ab5c4.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2633a7486c8a45c1828664e43d9ff851.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b73787e15fb74c2b872b96053f54a26e.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote e6bd3ec4865c4b55a208477cc9947478.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4d24a5b43423460f8e5bf24e0175e3a4.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 681bfa9f4d3c4897b887e7312b91d2a7.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote cfa3b6fc727448e880cfdca6dc319b13.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a1ce32948ef84732b30a9c8095c43587.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 812e43c5822948b196ecabc4e0d12ba3.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d9497398a4094d09a308041701ee93e5.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6ae6cb88501c4a59bf9cadfa33c441df.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1f261b263fae453c8a006a822d0ec380.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 433691d10fa74744b8b030d49081142b.md)
+2026-12-28 14:47:05: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:05: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote b57ec046465e4711b759b1b8b2eb5bcf.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote f6ca8eacf6e148a5ba67749b7d0bc42e.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 31353b5c46c6463999d165092c7a74e8.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c64b13effbf44bf98099128e4087937c.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 02a6ed12d2374db79f0563cfb6249048.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 36c5e34e312740b5a0890fd09fb0206a.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2fd3458865254dadbe8f9a2da2052ddb.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4566414c367c47cca0188befc56db1fc.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 50acea09fb874998a0cd152edc6b433c.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote eee9a3a46afc4eeebfca38b624d01960.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 277433a20a5e4af29f3e0fc290441459.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a65e565bc93e49a9abd24aba02c88941.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 297f06e6a2624e3ea281b42db1646ee7.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 4c0dbaa7efaf463f9ed6d5e0bac077b7.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote c1914163470848059e0b85f7ad273a40.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 0cb2e036a1a6421db3b6e0847b70ec9e.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 51ff753889194c09bb018d240aae253e.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote be67115421b7475491c94ae20b57a410.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 6e1764c548b54a29b5dfa713cc8e5c1e.md)
+2026-12-28 14:47:06: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:06: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 85dbf348dc744837b3ce62b988cdb25e.md)
+2026-12-28 14:47:07: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:07: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ac8407702be3416aae53e1adce9b9844.md)
+2026-12-28 14:47:07: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:07: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ed1b15a78e454cbf8a795cd252d2a573.md)
+2026-12-28 14:47:07: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:07: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 1bf0063e3d6b4910954548595a1c12fd.md)
+2026-12-28 14:47:07: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:07: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 5a2364d18a1f43d29b76e4f2cade8214.md)
+2026-12-28 14:47:07: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:07: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 80bc9250485548f795a07293977af3d9.md)
+2026-12-28 14:47:07: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:07: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 2c078b352eac4c3c8dabeb853140c29f.md)
+2026-12-28 14:47:07: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:07: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 77f76a8fe2fb4c41988e8a7754e91fd6.md)
+2026-12-28 14:47:07: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:07: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote d80d35a498884671b69ac8e91867e54e.md)
+2026-12-28 14:47:07: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:07: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote ff61681cb02840be871879897786a2ef.md)
+2026-12-28 14:47:07: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:07: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote 07b88fd1e0b544498134179ddd82f7e0.md)
+2026-12-28 14:47:07: Synchronizer: BasicDelta: Report: {"timestamp":1798465585000,"older":599,"newer":3,"equal":1,"ignored":0}
+2026-12-28 14:47:07: useFormNote: Sync has finished and note has never been changed - reloading it
+2026-12-28 14:47:07: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:47:07: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:08: Synchronizer: Sync: createLocal: remote exists but local does not: (Remote a87a7f075e204caab98fc01aced349bd.md)
+2026-12-28 14:47:08: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:08: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:08: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:47:08: Synchronizer: Sync: finished: Synchronisation finished [1798465582833]
+2026-12-28 14:47:08: Synchronizer: Operations completed: 
+2026-12-28 14:47:08: Synchronizer: createRemote: 9
+2026-12-28 14:47:08: Synchronizer: fetchingTotal: 604
+2026-12-28 14:47:08: Synchronizer: fetchingProcessed: 604
+2026-12-28 14:47:08: Synchronizer: createLocal: 601
+2026-12-28 14:47:08: Synchronizer: Total folders: 43
+2026-12-28 14:47:08: Synchronizer: Total notes: 260
+2026-12-28 14:47:08: Synchronizer: Total resources: 20
+2026-12-28 14:47:08: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:47:09: Performance: DecryptionWorker/start: Start at 81.26s
+2026-12-28 14:47:09: DecryptionWorker: cannot start because no master key is currently loaded.
+2026-12-28 14:47:09: Performance: DecryptionWorker/start: End at 81.26s (took 0.4ms)
+2026-12-28 14:47:14: Performance: SearchEngine/syncTables: Start at 86.96s
+2026-12-28 14:47:14: SearchEngine: Updating FTS table...
+2026-12-28 14:47:14: Updating items_normalized from {"updated_time":1798465554436,"id":"e35748a26d3441c78c7330187f79b723"}
+2026-12-28 14:47:14: SearchEngine: Updated FTS table in 41ms. Inserted: 8. Deleted: 0
+2026-12-28 14:47:14: Performance: SearchEngine/syncTables: End at 87.1s (took 141.3ms)
+2026-12-28 14:47:38: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":"433691d10fa74744b8b030d49081142b","windowId":"default"}
+2026-12-28 14:50:50: OcrService: Found 0 resources to process...
+2026-12-28 14:50:51: OcrService: 0 resources have been processed.
+2026-12-28 14:52:08: Running background sync on timer...
+2026-12-28 14:52:08: Preparing scheduled sync
+2026-12-28 14:52:08: Starting scheduled sync
+2026-12-28 14:52:08: Synchronizer: Sync: starting: Starting synchronisation to target 5... supportsAccurateTimestamp = false; supportsMultiPut = false} [1798465928172]
+2026-12-28 14:52:08: Synchronizer: Indexing resources...
+2026-12-28 14:52:08: ResourceService::indexNoteResources: Start
+2026-12-28 14:52:08: Performance: ResourceService/indexNoteResources: Start at 380.29s
+2026-12-28 14:52:09: Performance: ResourceService/indexNoteResources: End at 381.29s (took [ 1s ])
+2026-12-28 14:52:09: ResourceService::indexNoteResources: Completed
+2026-12-28 14:52:09: Performance: ShareService/maintenance: Start at 381.29s
+2026-12-28 14:52:09: Performance: ShareService/maintenance: End at 381.29s (took 0.1ms)
+2026-12-28 14:52:10: Synchronizer: Sync target remote info: {"version":3,"e2ee":{"value":false,"updatedTime":0},"activeMasterKeyId":{"value":"","updatedTime":0},"masterKeys":[],"noteLockKey":null,"ppk":{"value":null,"updatedTime":0},"appMinVersion":"3.7.0","revisionServiceEnabled":{"value":true,"updatedTime":0},"revisionServiceTtlDays":{"value":90,"updatedTime":0}}
+2026-12-28 14:52:10: Synchronizer: Sync target is already setup - checking it...
+2026-12-28 14:52:10: Synchronizer: Sync target local info: {"version":3,"e2ee":{"value":false,"updatedTime":0},"activeMasterKeyId":{"value":"","updatedTime":0},"masterKeys":[],"noteLockKey":null,"ppk":{"value":null,"updatedTime":0},"appMinVersion":"3.7.0","revisionServiceEnabled":{"value":true,"updatedTime":0},"revisionServiceTtlDays":{"value":90,"updatedTime":0}}
+2026-12-28 14:52:11: Synchronizer: Sync: deleteRemote: local has been deleted: (Remote 2c078b352eac4c3c8dabeb853140c29f)
+2026-12-28 14:52:11: Synchronizer: Sync: deleteRemote: local has been deleted: (Remote 77f76a8fe2fb4c41988e8a7754e91fd6)
+2026-12-28 14:52:12: Synchronizer: Sync: deleteRemote: local has been deleted: (Remote d80d35a498884671b69ac8e91867e54e)
+2026-12-28 14:52:12: Synchronizer: Sync: deleteRemote: local has been deleted: (Remote ff61681cb02840be871879897786a2ef)
+2026-12-28 14:52:13: Synchronizer: Sync: deleteRemote: local has been deleted: (Remote 07b88fd1e0b544498134179ddd82f7e0)
+2026-12-28 14:52:14: Synchronizer: Sync: deleteRemote: local has been deleted: (Remote a87a7f075e204caab98fc01aced349bd)
+2026-12-28 14:52:14: Synchronizer: TaskQueue.stop: syncDownload: waiting for tasks to complete: 0
+2026-12-28 14:52:14: Synchronizer: TaskQueue.stop: syncDownload: Done, waited for 0
+2026-12-28 14:52:14: Synchronizer: BasicDelta: Report: {"timestamp":1798465588000,"older":597,"newer":0,"equal":1,"ignored":0}
+2026-12-28 14:52:15: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:52:15: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:52:15: Synchronizer: Sync: deleteLocal: remote has been deleted: Note: (Local 2c078b352eac4c3c8dabeb853140c29f): (Remote 2c078b352eac4c3c8dabeb853140c29f.md)
+2026-12-28 14:52:15: DeleteAction: sync: deleteLocal: titles: ["5. Joplin Privacy Policy"]; Item IDs: ["2c078b352eac4c3c8dabeb853140c29f"]
+2026-12-28 14:52:15: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:52:15: Synchronizer: Sync: deleteLocal: remote has been deleted: Note: (Local 77f76a8fe2fb4c41988e8a7754e91fd6): (Remote 77f76a8fe2fb4c41988e8a7754e91fd6.md)
+2026-12-28 14:52:15: DeleteAction: sync: deleteLocal: titles: ["4. Tips"]; Item IDs: ["77f76a8fe2fb4c41988e8a7754e91fd6"]
+2026-12-28 14:52:15: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:52:15: Synchronizer: Sync: deleteLocal: remote has been deleted: Note: (Local d80d35a498884671b69ac8e91867e54e): (Remote d80d35a498884671b69ac8e91867e54e.md)
+2026-12-28 14:52:15: DeleteAction: sync: deleteLocal: titles: ["3. Synchronising your notes"]; Item IDs: ["d80d35a498884671b69ac8e91867e54e"]
+2026-12-28 14:52:15: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:52:15: Synchronizer: Sync: deleteLocal: remote has been deleted: Note: (Local ff61681cb02840be871879897786a2ef): (Remote ff61681cb02840be871879897786a2ef.md)
+2026-12-28 14:52:15: DeleteAction: sync: deleteLocal: titles: ["2. Importing and exporting notes"]; Item IDs: ["ff61681cb02840be871879897786a2ef"]
+2026-12-28 14:52:15: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:52:15: Synchronizer: Sync: deleteLocal: remote has been deleted: Note: (Local 07b88fd1e0b544498134179ddd82f7e0): (Remote 07b88fd1e0b544498134179ddd82f7e0.md)
+2026-12-28 14:52:15: DeleteAction: sync: deleteLocal: titles: ["1. Welcome to Joplin!"]; Item IDs: ["07b88fd1e0b544498134179ddd82f7e0"]
+2026-12-28 14:52:15: Synchronizer: Sync: fetchingProcessed: Processing fetched item
+2026-12-28 14:52:15: Synchronizer: Sync: deleteLocal: remote has been deleted: Folder: (Local a87a7f075e204caab98fc01aced349bd): (Remote a87a7f075e204caab98fc01aced349bd.md)
+2026-12-28 14:52:15: DeleteAction: Sync: folder titles: ["Welcome!"]; Item IDs: ["a87a7f075e204caab98fc01aced349bd"]
+2026-12-28 14:52:15: Synchronizer: Sync: finished: Synchronisation finished [1798465928172]
+2026-12-28 14:52:15: Synchronizer: Operations completed: 
+2026-12-28 14:52:15: Synchronizer: deleteRemote: 6
+2026-12-28 14:52:15: Synchronizer: fetchingTotal: 6
+2026-12-28 14:52:15: Synchronizer: fetchingProcessed: 6
+2026-12-28 14:52:15: Synchronizer: deleteLocal: 6
+2026-12-28 14:52:15: Synchronizer: Total folders: 42
+2026-12-28 14:52:15: Synchronizer: Total notes: 255
+2026-12-28 14:52:15: Synchronizer: Total resources: 20
+2026-12-28 14:52:15: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:52:16: Performance: DecryptionWorker/start: Start at 388.3s
+2026-12-28 14:52:16: DecryptionWorker: cannot start because no master key is currently loaded.
+2026-12-28 14:52:16: Performance: DecryptionWorker/start: End at 388.3s (took 0.5ms)
+2026-12-28 14:52:19: Performance: SearchEngine/syncTables: Start at 391.29s
+2026-12-28 14:52:19: SearchEngine: Updating FTS table...
+2026-12-28 14:52:19: Updating items_normalized from {"updated_time":1798465554436,"id":"e35748a26d3441c78c7330187f79b723"}
+2026-12-28 14:52:19: SearchEngine: Updated FTS table in 42ms. Inserted: 0. Deleted: 5
+2026-12-28 14:52:19: Performance: SearchEngine/syncTables: End at 391.43s (took 142.2ms)
+2026-12-28 14:55:50: OcrService: Found 0 resources to process...
+2026-12-28 14:55:51: OcrService: 0 resources have been processed.
+2026-12-28 14:55:52: RevisionService: maintenance: Starting...
+2026-12-28 14:55:52: RevisionService: maintenance: Service is enabled
+2026-12-28 14:55:52: RevisionService: collectRevisions: Created revisions for 0 notes
+2026-12-28 14:55:52: RevisionService: maintenance: Done in 102ms
+2026-12-28 14:57:15: Running background sync on timer...
+2026-12-28 14:57:15: Preparing scheduled sync
+2026-12-28 14:57:15: Starting scheduled sync
+2026-12-28 14:57:15: Synchronizer: Sync: starting: Starting synchronisation to target 5... supportsAccurateTimestamp = false; supportsMultiPut = false} [1798466235203]
+2026-12-28 14:57:15: Synchronizer: Indexing resources...
+2026-12-28 14:57:15: ResourceService::indexNoteResources: Start
+2026-12-28 14:57:15: Performance: ResourceService/indexNoteResources: Start at 687.32s
+2026-12-28 14:57:15: Performance: ResourceService/indexNoteResources: End at 687.47s (took 144.5ms)
+2026-12-28 14:57:15: ResourceService::indexNoteResources: Completed
+2026-12-28 14:57:15: Performance: ShareService/maintenance: Start at 687.47s
+2026-12-28 14:57:15: Performance: ShareService/maintenance: End at 687.47s (took 0.1ms)
+2026-12-28 14:57:16: Synchronizer: Sync target remote info: {"version":3,"e2ee":{"value":false,"updatedTime":0},"activeMasterKeyId":{"value":"","updatedTime":0},"masterKeys":[],"noteLockKey":null,"ppk":{"value":null,"updatedTime":0},"appMinVersion":"3.7.0","revisionServiceEnabled":{"value":true,"updatedTime":0},"revisionServiceTtlDays":{"value":90,"updatedTime":0}}
+2026-12-28 14:57:16: Synchronizer: Sync target is already setup - checking it...
+2026-12-28 14:57:16: Synchronizer: Sync target local info: {"version":3,"e2ee":{"value":false,"updatedTime":0},"activeMasterKeyId":{"value":"","updatedTime":0},"masterKeys":[],"noteLockKey":null,"ppk":{"value":null,"updatedTime":0},"appMinVersion":"3.7.0","revisionServiceEnabled":{"value":true,"updatedTime":0},"revisionServiceTtlDays":{"value":90,"updatedTime":0}}
+2026-12-28 14:57:16: Synchronizer: TaskQueue.stop: syncDownload: waiting for tasks to complete: 0
+2026-12-28 14:57:16: Synchronizer: TaskQueue.stop: syncDownload: Done, waited for 0
+2026-12-28 14:57:16: Synchronizer: BasicDelta: Report: {"timestamp":1798465588000,"older":597,"newer":0,"equal":1,"ignored":0}
+2026-12-28 14:57:16: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 14:57:16: Synchronizer: Sync: finished: Synchronisation finished [1798466235203]
+2026-12-28 14:57:16: Synchronizer: Operations completed: 
+2026-12-28 14:57:16: Synchronizer: fetchingTotal: -
+2026-12-28 14:57:16: Synchronizer: Total folders: 42
+2026-12-28 14:57:16: Synchronizer: Total notes: 255
+2026-12-28 14:57:16: Synchronizer: Total resources: 20
+2026-12-28 14:57:16: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 14:57:17: Performance: DecryptionWorker/start: Start at 689.94s
+2026-12-28 14:57:17: DecryptionWorker: cannot start because no master key is currently loaded.
+2026-12-28 14:57:17: Performance: DecryptionWorker/start: End at 689.94s (took 0.4ms)
+2026-12-28 14:57:25: Performance: SearchEngine/syncTables: Start at 697.47s
+2026-12-28 14:57:25: SearchEngine: Updating FTS table...
+2026-12-28 14:57:25: Updating items_normalized from {"updated_time":1798465554436,"id":"e35748a26d3441c78c7330187f79b723"}
+2026-12-28 14:57:25: SearchEngine: Updated FTS table in 1ms. Inserted: 0. Deleted: 0
+2026-12-28 14:57:25: Performance: SearchEngine/syncTables: End at 697.57s (took 101.1ms)
+2026-12-28 15:00:51: OcrService: Found 0 resources to process...
+2026-12-28 15:00:51: OcrService: 0 resources have been processed.
+2026-12-28 15:02:16: Running background sync on timer...
+2026-12-28 15:02:16: Preparing scheduled sync
+2026-12-28 15:02:16: Starting scheduled sync
+2026-12-28 15:02:16: Synchronizer: Sync: starting: Starting synchronisation to target 5... supportsAccurateTimestamp = false; supportsMultiPut = false} [1798466536848]
+2026-12-28 15:02:16: Synchronizer: Indexing resources...
+2026-12-28 15:02:16: ResourceService::indexNoteResources: Start
+2026-12-28 15:02:16: Performance: ResourceService/indexNoteResources: Start at 988.97s
+2026-12-28 15:02:16: Performance: ResourceService/indexNoteResources: End at 989.07s (took 100.6ms)
+2026-12-28 15:02:16: ResourceService::indexNoteResources: Completed
+2026-12-28 15:02:16: Performance: ShareService/maintenance: Start at 989.07s
+2026-12-28 15:02:16: Performance: ShareService/maintenance: End at 989.07s (took 0ms)
+2026-12-28 15:02:17: Synchronizer: Sync target remote info: {"version":3,"e2ee":{"value":false,"updatedTime":0},"activeMasterKeyId":{"value":"","updatedTime":0},"masterKeys":[],"noteLockKey":null,"ppk":{"value":null,"updatedTime":0},"appMinVersion":"3.7.0","revisionServiceEnabled":{"value":true,"updatedTime":0},"revisionServiceTtlDays":{"value":90,"updatedTime":0}}
+2026-12-28 15:02:17: Synchronizer: Sync target is already setup - checking it...
+2026-12-28 15:02:17: Synchronizer: Sync target local info: {"version":3,"e2ee":{"value":false,"updatedTime":0},"activeMasterKeyId":{"value":"","updatedTime":0},"masterKeys":[],"noteLockKey":null,"ppk":{"value":null,"updatedTime":0},"appMinVersion":"3.7.0","revisionServiceEnabled":{"value":true,"updatedTime":0},"revisionServiceTtlDays":{"value":90,"updatedTime":0}}
+2026-12-28 15:02:17: Synchronizer: TaskQueue.stop: syncDownload: waiting for tasks to complete: 0
+2026-12-28 15:02:17: Synchronizer: TaskQueue.stop: syncDownload: Done, waited for 0
+2026-12-28 15:02:17: Synchronizer: BasicDelta: Report: {"timestamp":1798465588000,"older":597,"newer":0,"equal":1,"ignored":0}
+2026-12-28 15:02:18: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-28 15:02:18: Synchronizer: Sync: finished: Synchronisation finished [1798466536848]
+2026-12-28 15:02:18: Synchronizer: Operations completed: 
+2026-12-28 15:02:18: Synchronizer: fetchingTotal: -
+2026-12-28 15:02:18: Synchronizer: Total folders: 42
+2026-12-28 15:02:18: Synchronizer: Total notes: 255
+2026-12-28 15:02:18: Synchronizer: Total resources: 20
+2026-12-28 15:02:18: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-28 15:02:19: Performance: DecryptionWorker/start: Start at 991.31s
+2026-12-28 15:02:19: DecryptionWorker: cannot start because no master key is currently loaded.
+2026-12-28 15:02:19: Performance: DecryptionWorker/start: End at 991.31s (took 0.7ms)
+2026-12-28 15:02:26: Performance: SearchEngine/syncTables: Start at 999.07s
+2026-12-28 15:02:26: SearchEngine: Updating FTS table...
+2026-12-28 15:02:27: Updating items_normalized from {"updated_time":1798465554436,"id":"e35748a26d3441c78c7330187f79b723"}
+2026-12-28 15:02:27: SearchEngine: Updated FTS table in 2ms. Inserted: 0. Deleted: 0
+2026-12-28 15:02:27: Performance: SearchEngine/syncTables: End at 999.17s (took 102.8ms)
