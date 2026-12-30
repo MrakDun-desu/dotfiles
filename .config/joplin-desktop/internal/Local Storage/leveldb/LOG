@@ -1,2 +1,3 @@
-2026/12/28-14:45:47.834 424a Creating DB /home/mrak/.config/joplin-desktop/internal/Local Storage/leveldb since it was missing.
-2026/12/28-14:45:47.850 424a Reusing MANIFEST /home/mrak/.config/joplin-desktop/internal/Local Storage/leveldb/MANIFEST-000001
+2026/12/30-14:57:13.620 302a Reusing MANIFEST /home/mrak/.config/joplin-desktop/internal/Local Storage/leveldb/MANIFEST-000001
+2026/12/30-14:57:13.623 302a Recovering log #3
+2026/12/30-14:57:13.623 302a Reusing old log /home/mrak/.config/joplin-desktop/internal/Local Storage/leveldb/000003.log 

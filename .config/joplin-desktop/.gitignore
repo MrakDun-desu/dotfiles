@@ -1,0 +1,5 @@
+database.sqlite
+internal/
+lock
+log*
+window-state-prod.json

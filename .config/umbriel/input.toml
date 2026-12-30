@@ -20,5 +20,6 @@ gestures.four_finger.up = "overview"
 [input.cursor]
 size = 24
 follows_focus = true
+# Set to 500 ms once the fix gets merged
 hide_timeout_ms = 5000
 warp_on_open = true

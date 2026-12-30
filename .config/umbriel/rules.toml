@@ -1,30 +1,35 @@
-# ==============================================================================
+# =============================================================================
 # Named workspaces
 [[workspace]]
 name = "chat"
+home_output = "eDP-1"
 
 [[workspace]]
 name = "browser"
 layout.mode = "master"
 order = 1
+home_output = "DP-1"
 
 [[workspace]]
 name = "obs"
 persistent = false
-layout.mode = "stacking"
+home_output = "DP-1"
 
 [[workspace]]
 name = "notes"
 persistent = false
+home_output = "DP-1"
 
 [[workspace]]
 name = "gaming"
 persistent = false
+home_output = "DP-1"
 
 [[workspace]]
 name = "coding"
 persistent = false
-layout.mode = "dwindle"
+layout.mode = "master"
+home_output = "DP-1"
 
 # ==============================================================================
 # Window rules
@@ -110,6 +115,10 @@ match.app_id = "moe.launcher.an-anime-game-launcher"
 default_workspace = "gaming"
 
 [[window_rule]]
+match.app_id = "Mesen"
+default_workspace = "gaming"
+
+[[window_rule]]
 match.app_id = "org.kde.Krita"
 default_output = "HDMI-A-1"
 
@@ -142,3 +151,4 @@ default_workspace = "obs"
 [[window_rule]]
 match.app_id = "^zen$"
 default_workspace = "browser"
+confine_pointer = false

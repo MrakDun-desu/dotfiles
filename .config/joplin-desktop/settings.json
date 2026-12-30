@@ -13,8 +13,8 @@
 	"markdown.plugin.sup": true,
 	"markdown.plugin.abbr": true,
 	"style.editor.fontSize": 13,
-	"style.editor.fontFamily": "FantasqueSansM Nerd Font",
-	"style.editor.monospaceFontFamily": "FantasqueSansM Nerd Font Mono",
+	"style.editor.fontFamily": "Maple Mono NF CN",
+	"style.editor.monospaceFontFamily": "Maple Mono NF CN",
 	"style.viewer.fontFamily": "Cantarell",
 	"ui.layout": {
 		"key": "root",

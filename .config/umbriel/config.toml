@@ -27,6 +27,7 @@ autostart = [
     "vesktop",
     "easyeffects --hide-window --service-mode",
     "nextcloud --background",
+    "udiskie"
 ]
 
 show_cheatsheet = false
