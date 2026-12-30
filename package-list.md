@@ -14,6 +14,7 @@ bun
 cachy-update
 cachyos-gaming-meta
 calibre
+chafa
 docker
 docker-buildx
 docker-compose
@@ -24,6 +25,7 @@ fd
 filelight
 fish
 fzf
+imagemagick
 gamemode
 ghostty
 git-delta

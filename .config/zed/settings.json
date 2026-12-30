@@ -49,10 +49,10 @@
 
   "ui_font_family": "Cantarell",
 
-  "buffer_font_family": "FantasqueSansM Nerd Font",
+  "buffer_font_family": "monospace",
 
   "terminal": {
-    "font_family": "FantasqueSansM Nerd Font",
+    "font_family": "monospace",
     "font_size": 12.0
   },
   "project_panel": {

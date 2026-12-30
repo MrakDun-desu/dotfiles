@@ -4,14 +4,10 @@
     "padding": {
       "top": 2
     },
-    // "source": "$HOME/Pictures/Pfps/mari_no_bg.png",
+    "source": "$HOME/Pictures/Pfps/mari_no_bg.png",
     "type": "auto",
     "height": 25,
-    "width": 62,
-    "color": {
-      "1": "#cb63f7",
-      "2": "#63befe"
-    }
+    "width": 62
   },
   "modules": [
     "title",

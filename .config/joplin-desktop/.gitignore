@@ -1,5 +1,6 @@
-database.sqlite
-internal/
-lock
-log*
-window-state-prod.json
+/*
+
+!settings.json
+!resources/
+!.gitignore
+
