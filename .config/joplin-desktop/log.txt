@@ -4623,3 +4623,166 @@ Error: GET info.json: No public access to this resource., This request is not fo
 2026-12-30 16:37:17: RevisionService: maintenance: Service is enabled
 2026-12-30 16:37:17: RevisionService: collectRevisions: Created revisions for 0 notes
 2026-12-30 16:37:17: RevisionService: maintenance: Done in 103ms
+2026-12-30 17:38:09: Performance: main: Start at 0.8s
+2026-12-30 17:38:09: Performance: app/start: Start at 0.84s
+2026-12-30 17:38:09: Performance: BaseApplication/start: Start at 0.84s
+2026-12-30 17:38:09: App: Profile directory: /home/mrak/.config/joplin-desktop
+2026-12-30 17:38:09: App: Root profile directory: /home/mrak/.config/joplin-desktop
+2026-12-30 17:38:09: Database was open successfully
+2026-12-30 17:38:09: sqlite-vec extension loaded
+2026-12-30 17:38:09: Checking for database schema update...
+2026-12-30 17:38:09: Current database version {"version":54,"table_fields_version":54}
+2026-12-30 17:38:09: Upgrading database from version 54
+2026-12-30 17:38:09: New version: 54. Previously recorded version: 54
+2026-12-30 17:38:09: KeychainService: Driver unsupported:electron-safeStorage
+2026-12-30 17:38:09: KeychainService: Driver unsupported:node-keytar
+2026-12-30 17:38:09: KeychainService: checking if keychain supported
+2026-12-30 17:38:09: KeychainService: check was already done - skipping. Supported: 0
+2026-12-30 17:38:09: e2ee/utils: Master password is not set - trying to get it from the active master key...
+2026-12-30 17:38:09: handleSyncStartupOperation: Processing operation: 0
+2026-12-30 17:38:09: App: Client ID: 5455750c180044b1adcdfae5d0dda8d1
+2026-12-30 17:38:09: models/Setting: Applying default migrations...
+2026-12-30 17:38:09: e2ee/utils: Trying to load 0 master keys...
+2026-12-30 17:38:09: e2ee/utils: Loaded master keys: 0
+2026-12-30 17:38:09: ResourceFetcher: Auto-add resources: Mode: always
+2026-12-30 17:38:09: permanentlyDeleteOldData: Processing items older than 7776000000ms...
+2026-12-30 17:38:09: ResourceFetcher: Auto-added resources: 0
+2026-12-30 17:38:09: permanentlyDeleteOldData: Items to permanently delete: {"folderIds":[],"noteIds":[]}
+2026-12-30 17:38:09: Performance: BaseApplication/start: End at 0.88s (took 41.5ms)
+2026-12-30 17:38:09: App: "syncInfoCache" was changed - setting up encryption related code
+2026-12-30 17:38:09: e2ee/utils: Trying to load 0 master keys...
+2026-12-30 17:38:09: e2ee/utils: Loaded master keys: 0
+2026-12-30 17:38:09: App: "syncInfoCache" was changed - setting up encryption related code
+2026-12-30 17:38:09: e2ee/utils: Trying to load 0 master keys...
+2026-12-30 17:38:09: e2ee/utils: Loaded master keys: 0
+2026-12-30 17:38:09: App: "syncInfoCache" was changed - setting up encryption related code
+2026-12-30 17:38:09: e2ee/utils: Trying to load 0 master keys...
+2026-12-30 17:38:09: e2ee/utils: Loaded master keys: 0
+2026-12-30 17:38:09: Performance: app/set up extra debug logging: Start at 0.88s
+2026-12-30 17:38:09: app.start: doing regular boot
+2026-12-30 17:38:09: Performance: app/set up extra debug logging: End at 0.88s (took 0.1ms)
+2026-12-30 17:38:09: Performance: app/set up registry: Start at 0.88s
+2026-12-30 17:38:09: Performance: app/set up registry: End at 0.88s (took 0ms)
+2026-12-30 17:38:09: Performance: app/set up auto updater: Start at 0.88s
+2026-12-30 17:38:09: App: Setting up auto-updater service...
+2026-12-30 17:38:09: Performance: app/set up auto updater: End at 0.88s (took 0.1ms)
+2026-12-30 17:38:09: Performance: app/set up AlarmService: Start at 0.88s
+2026-12-30 17:38:09: Performance: app/set up AlarmService: End at 0.88s (took 0ms)
+2026-12-30 17:38:09: Performance: app/set up custom protocol handler: Start at 0.88s
+2026-12-30 17:38:09: Performance: app/set up custom protocol handler: End at 0.88s (took 1.1ms)
+2026-12-30 17:38:09: Performance: app/initialize PluginManager, redux, CommandService, and KeymapService: Start at 0.88s
+2026-12-30 17:38:09: Performance: app/initialize PluginManager, redux, CommandService, and KeymapService: End at 0.89s (took 3.7ms)
+2026-12-30 17:38:09: Performance: app/initialize PerFolderSortOrderService: Start at 0.89s
+2026-12-30 17:38:09: Performance: app/initialize PerFolderSortOrderService: End at 0.89s (took 0.4ms)
+2026-12-30 17:38:09: Performance: app/dispatch initial settings: Start at 0.89s
+2026-12-30 17:38:09: OcrService: Starting background service...
+2026-12-30 17:38:09: Performance: app/dispatch initial settings: End at 0.9s (took 10.3ms)
+2026-12-30 17:38:09: Performance: app/update folders and tags: Start at 0.9s
+2026-12-30 17:38:09: App: "syncInfoCache" was changed - setting up encryption related code
+2026-12-30 17:38:09: e2ee/utils: Trying to load 0 master keys...
+2026-12-30 17:38:09: e2ee/utils: Loaded master keys: 0
+2026-12-30 17:38:09: App: "syncInfoCache" was changed - setting up encryption related code
+2026-12-30 17:38:09: e2ee/utils: Trying to load 0 master keys...
+2026-12-30 17:38:09: e2ee/utils: Loaded master keys: 0
+2026-12-30 17:38:09: App: "syncInfoCache" was changed - setting up encryption related code
+2026-12-30 17:38:09: e2ee/utils: Trying to load 0 master keys...
+2026-12-30 17:38:09: e2ee/utils: Loaded master keys: 0
+2026-12-30 17:38:09: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-30 17:38:09: OcrService: Found 0 resources to process...
+2026-12-30 17:38:09: Performance: app/update folders and tags: End at 0.91s (took 11.4ms)
+2026-12-30 17:38:09: Performance: app/set up custom CSS: Start at 0.91s
+2026-12-30 17:38:09: Performance: app/set up custom CSS: End at 0.91s (took 0.5ms)
+2026-12-30 17:38:09: Performance: app/send initial selection to redux: Start at 0.91s
+2026-12-30 17:38:09: Performance: app/send initial selection to redux: End at 0.91s (took 0.9ms)
+2026-12-30 17:38:09: Performance: app/initializeUserFetcher: Start at 0.91s
+2026-12-30 17:38:09: Performance: app/initializeUserFetcher: End at 0.91s (took 0.1ms)
+2026-12-30 17:38:09: Performance: app/updateTray: Start at 0.91s
+2026-12-30 17:38:09: Performance: app/updateTray: End at 0.91s (took 0.3ms)
+2026-12-30 17:38:09: Performance: app/set main window state: Start at 0.91s
+2026-12-30 17:38:09: Performance: app/set main window state: End at 0.91s (took 1.6ms)
+2026-12-30 17:38:09: Performance: app/complete pending Joplin Cloud auth: Start at 0.91s
+2026-12-30 17:38:09: Performance: app/complete pending Joplin Cloud auth: End at 0.91s (took 0ms)
+2026-12-30 17:38:09: Performance: app/start maintenance tasks: Start at 0.91s
+2026-12-30 17:38:09: Performance: ShareService/maintenance: Start at 0.91s
+2026-12-30 17:38:09: Performance: ShareService/maintenance: End at 0.91s (took 0ms)
+2026-12-30 17:38:09: Performance: app/start maintenance tasks: End at 0.91s (took 0.3ms)
+2026-12-30 17:38:09: Performance: app/set up ClipperServer: Start at 0.91s
+2026-12-30 17:38:09: Performance: app/set up ClipperServer: End at 0.91s (took 0.1ms)
+2026-12-30 17:38:09: Performance: app/set up external edit watchers: Start at 0.91s
+2026-12-30 17:38:09: Performance: app/set up external edit watchers: End at 0.91s (took 0.4ms)
+2026-12-30 17:38:09: Performance: app/listen for main process events: Start at 0.91s
+2026-12-30 17:38:10: Performance: app/listen for main process events: End at 1.59s (took [ 0.67s ])
+2026-12-30 17:38:10: Performance: app/initPluginService: Start at 1.59s
+2026-12-30 17:38:10: PluginService: Loading full plugin: io.github.jackgruber.backup
+2026-12-30 17:38:10: PluginService: Using already extracted plugin: io.github.jackgruber.backup
+2026-12-30 17:38:10: PluginService: Loading plugin from /home/mrak/.config/joplin-desktop/cache/io.github.jackgruber.backup
+2026-12-30 17:38:10: PluginService: Loading full plugin: io.github.personalizedrefrigerator.js-draw
+2026-12-30 17:38:10: PluginService: Using already extracted plugin: io.github.personalizedrefrigerator.js-draw
+2026-12-30 17:38:10: PluginService: Loading plugin from /home/mrak/.config/joplin-desktop/cache/io.github.personalizedrefrigerator.js-draw
+2026-12-30 17:38:10: Performance: app/initPluginService: End at 1.7s (took 117.7ms)
+2026-12-30 17:38:10: Performance: app/setupContextMenu: Start at 1.7s
+2026-12-30 17:38:10: Performance: app/setupContextMenu: End at 1.71s (took 8.1ms)
+2026-12-30 17:38:10: Performance: app/set up SpellCheckerService: Start at 1.71s
+2026-12-30 17:38:10: SpellCheckerServiceDriverNative: Set effective languages to ""
+2026-12-30 17:38:10: OcrService: 0 resources have been processed.
+2026-12-30 17:38:10: SpellCheckerServiceDriverNative: Set effective languages to "en-US"
+2026-12-30 17:38:10: Performance: app/set up SpellCheckerService: End at 1.73s (took 15.9ms)
+2026-12-30 17:38:10: Performance: app/listen for resource events: Start at 1.73s
+2026-12-30 17:38:10: Performance: app/listen for resource events: End at 1.73s (took 0.2ms)
+2026-12-30 17:38:10: Performance: app/listen for note lock session events: Start at 1.73s
+2026-12-30 17:38:10: Performance: app/listen for note lock session events: End at 1.73s (took 0.1ms)
+2026-12-30 17:38:10: Performance: app/setupOcrService: Start at 1.73s
+2026-12-30 17:38:10: Performance: app/setupOcrService: End at 1.73s (took 0.1ms)
+2026-12-30 17:38:10: Performance: app/start: End at 1.73s (took [ 0.89s ])
+2026-12-30 17:38:10: Performance: main: End at 1.89s (took [[ 1.09s ]])
+2026-12-30 17:38:10: joplin.plugins: Starting plugin: io.github.jackgruber.backup
+2026-12-30 17:38:10: Preparing scheduled sync
+2026-12-30 17:38:10: Starting scheduled sync
+2026-12-30 17:38:10: Synchronizer: Sync: starting: Starting synchronisation to target 5... supportsAccurateTimestamp = false; supportsMultiPut = false} [1798648690769]
+2026-12-30 17:38:10: Synchronizer: Indexing resources...
+2026-12-30 17:38:10: ResourceService::indexNoteResources: Start
+2026-12-30 17:38:10: Performance: ResourceService/indexNoteResources: Start at 2.02s
+2026-12-30 17:38:10: Performance: DecryptionWorker/start: Start at 2.03s
+2026-12-30 17:38:10: DecryptionWorker: cannot start because no master key is currently loaded.
+2026-12-30 17:38:10: Performance: DecryptionWorker/start: End at 2.03s (took 0.4ms)
+2026-12-30 17:38:10: joplin.plugins: Starting plugin: io.github.personalizedrefrigerator.js-draw
+2026-12-30 17:38:10: useFormNote: Sync has finished and note has never been changed - reloading it
+2026-12-30 17:38:11: joplin.plugins: Finished running onStart handler: io.github.personalizedrefrigerator.js-draw (Took 503ms)
+2026-12-30 17:38:11: Performance: ResourceService/indexNoteResources: End at 2.59s (took [ 0.57s ])
+2026-12-30 17:38:11: ResourceService::indexNoteResources: Completed
+2026-12-30 17:38:11: Performance: ShareService/maintenance: Start at 2.59s
+2026-12-30 17:38:11: Performance: ShareService/maintenance: End at 2.59s (took 0.1ms)
+2026-12-30 17:38:11: joplin.plugins: Finished running onStart handler: io.github.jackgruber.backup (Took 633ms)
+2026-12-30 17:38:11: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":"433691d10fa74744b8b030d49081142b","windowId":"default"}
+2026-12-30 17:38:12: Synchronizer: Sync target remote info: {"version":3,"e2ee":{"value":false,"updatedTime":0},"activeMasterKeyId":{"value":"","updatedTime":0},"masterKeys":[],"noteLockKey":null,"ppk":{"value":null,"updatedTime":0},"appMinVersion":"3.7.0","revisionServiceEnabled":{"value":true,"updatedTime":0},"revisionServiceTtlDays":{"value":90,"updatedTime":0}}
+2026-12-30 17:38:12: Synchronizer: Sync target is already setup - checking it...
+2026-12-30 17:38:12: Synchronizer: Sync target local info: {"version":3,"e2ee":{"value":false,"updatedTime":0},"activeMasterKeyId":{"value":"","updatedTime":0},"masterKeys":[],"noteLockKey":null,"ppk":{"value":null,"updatedTime":0},"appMinVersion":"3.7.0","revisionServiceEnabled":{"value":true,"updatedTime":0},"revisionServiceTtlDays":{"value":90,"updatedTime":0}}
+2026-12-30 17:38:12: Synchronizer: BasicDelta: Report: {"timestamp":1798641643000,"older":599,"newer":0,"equal":1,"ignored":0}
+2026-12-30 17:38:12: Synchronizer: Sync: fetchingTotal: Fetching delta items from sync target
+2026-12-30 17:38:12: Synchronizer: Sync: finished: Synchronisation finished [1798648690769]
+2026-12-30 17:38:12: Synchronizer: Operations completed: 
+2026-12-30 17:38:12: Synchronizer: fetchingTotal: -
+2026-12-30 17:38:12: Synchronizer: Total folders: 42
+2026-12-30 17:38:12: Synchronizer: Total notes: 255
+2026-12-30 17:38:12: Synchronizer: Total resources: 20
+2026-12-30 17:38:12: checkDisabledSyncItemsNotification: No errors: Hiding notification
+2026-12-30 17:38:12: Updating all notifications...
+2026-12-30 17:38:12: Garbage collecting alarms...
+2026-12-30 17:38:12: RevisionService: runInBackground: Starting background service with revision collection interval 600000
+2026-12-30 17:38:12: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":"1bf0063e3d6b4910954548595a1c12fd","windowId":"default"}
+2026-12-30 17:38:13: Performance: DecryptionWorker/start: Start at 5.09s
+2026-12-30 17:38:13: DecryptionWorker: cannot start because no master key is currently loaded.
+2026-12-30 17:38:13: Performance: DecryptionWorker/start: End at 5.09s (took 0.5ms)
+2026-12-30 17:38:15: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":"47d7afa67ed2434d93282b356adea74d","windowId":"default"}
+2026-12-30 17:38:16: RevisionService: maintenance: Starting...
+2026-12-30 17:38:16: RevisionService: maintenance: Service is enabled
+2026-12-30 17:38:16: RevisionService: collectRevisions: Created revisions for 0 notes
+2026-12-30 17:38:16: RevisionService: maintenance: Done in 104ms
+2026-12-30 17:38:18: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":"7a5fe62e37a04c4f83e7f85f5400e264","windowId":"default"}
+2026-12-30 17:38:19: Performance: SearchEngine/syncTables: Start at 10.88s
+2026-12-30 17:38:19: SearchEngine: Updating FTS table...
+2026-12-30 17:38:19: Updating items_normalized from {"updated_time":1798465554436,"id":"e35748a26d3441c78c7330187f79b723"}
+2026-12-30 17:38:19: SearchEngine: Updated FTS table in 3ms. Inserted: 0. Deleted: 0
+2026-12-30 17:38:19: Performance: SearchEngine/syncTables: End at 10.98s (took 103.5ms)
+2026-12-30 17:38:20: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":"245c13d2befd4ad897bb22d1b4054c0d","windowId":"default"}
+2026-12-30 17:38:24: EditorPluginHandler: emitActivationCheck: responses: {"activatedEditors":[],"effectiveNoteId":"433691d10fa74744b8b030d49081142b","windowId":"default"}

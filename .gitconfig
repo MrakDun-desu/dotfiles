@@ -2,9 +2,8 @@
     defaultBranch = main
 
 [user]
-    name = Marek Danco
-    email = m.danco42@gmail.com
-	signingkey = /home/mrakwork/.ssh/id_ed25519.pub
+    name = Mrak
+    email = m.danco@protonmail.com
 
 [core]
     editor = nvim
