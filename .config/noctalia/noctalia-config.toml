@@ -41,12 +41,6 @@ connection_notifications = true
 
 [brightness]
 enable_ddcutil = true
-enable_scheduled_brightness = true
-scheduled_day_brightness = 0.7
-
-    [brightness.monitor.DP-3]
-    scheduled_day_brightness = 0.5
-    scheduled_night_brightness = 0.3
 
 [control_center.calendar]
 show_events_card = false
@@ -62,16 +56,12 @@ reserve_space = false
 show_dots = true
 show_instance_count = false
 
-[location]
-address = "Brno, Czechia"
-
 [nightlight]
 enabled = true
 
 [notification]
 filter_order = [ "filter" ]
 layer = "overlay"
-monitors = [ "DP-1" ]
 
     [notification.filter.filter]
     allow_permanent = true
@@ -96,6 +86,9 @@ umbriel_audio_provider_enabled = true
     confirm_region = true
     format = "webp"
     save_to_file = false
+
+    [shell.window_switcher]
+    mru = true
 
     [[shell.session.actions]]
     action = "logout"
@@ -166,9 +159,6 @@ source = "community"
 
 [wallpaper]
 directory = "/home/mrak/Pictures/Wallpapers"
-
-    [wallpaper.default]
-    path = "/home/mrak/Pictures/Wallpapers/mari_basil.jpg"
 
 [widget.network]
 show_label = false
