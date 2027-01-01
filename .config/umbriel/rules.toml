@@ -115,10 +115,6 @@ match.app_id = "moe.launcher.an-anime-game-launcher"
 default_workspace = "gaming"
 
 [[window_rule]]
-match.app_id = "Mesen"
-default_workspace = "gaming"
-
-[[window_rule]]
 match.app_id = "org.kde.Krita"
 default_output = "HDMI-A-1"
 
